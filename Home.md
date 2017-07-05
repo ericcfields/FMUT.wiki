@@ -20,6 +20,4 @@ For reviews of the motivation, logic, and implementation of mass univariate stat
 For introduction to the functionality and usage of the Mass Univariate Toolbox, see: 
 http://www.openwetware.org/wiki/Mass_Univariate_ERP_Toolbox
 
-The FMUT uses the GND structure of the MUT. FMUT functions also use the same basic syntax and many of the same options as similar MUT functions. Information available in the MUT documentation will not be repeated below, so it is highly recommended you read [the MUT tutorial](http://www.openwetware.org/wiki/Mass_Univariate_ERP_Toolbox:_Tutorial) before reading this documentation.
-
 Please contact Eric Fields (Eric.Fields@tufts.edu) with any issues.
