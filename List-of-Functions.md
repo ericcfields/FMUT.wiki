@@ -37,7 +37,7 @@ py_fmut.exe | PyInstaller bundled version of fmut.py that will work without a Py
 
 # Third party functions and libraries
 
-All third party code and libraries are released under permissive free and open source licenses. Licenses are distributed with FMUT.)
+All third party code and libraries are released under permissive free and open source licenses. Licenses are distributed with FMUT.
 
 Name | Description
 ------------ | ------------
