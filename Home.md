@@ -1,4 +1,4 @@
-# Factorial Mass Univariate Toolbox Documentation
+# Factorial Mass Univariate ERP Toolbox Documentation
 
 **IMPORTANT NOTE:** This is a beta version of this software. Do not assume the results are accurate without further independent testing. Please report any bugs, problems, issues, or suggestions to  Eric.Fields@tufts.edu  
 
@@ -8,7 +8,7 @@ Fields, E. C. (2017). Factorial Mass Univariate Toolbox [Computer software]. htt
 
 ## Background and general introduction
 
-The Factorial Mass Univariate (FMUT) is an extension to David Groppe’s [Mass Univariate Toolbox (MUT)](http://www.openwetware.org/wiki/Mass_Univariate_ERP_Toolbox). The MUT implements *t*-tests for several different mass univariate approaches to the analysis of ERP data. The FMUT adds to this by implementing one-way and factorial ANOVA versions of the same mass univariate approaches.
+The Factorial Mass Univariate ERP Toolbox (FMUT) is an extension to David Groppe’s [Mass Univariate ERP Toolbox (MUT)](http://www.openwetware.org/wiki/Mass_Univariate_ERP_Toolbox). The MUT implements *t*-tests for several different mass univariate approaches to the analysis of ERP data. The FMUT adds to this by implementing one-way and factorial ANOVA versions of the same mass univariate approaches.
 
 This documentation assumes you are familiar with the mass univariate approach and the various multiple comparisons corrections that can be used. It also assumes you are familiar with the Mass Univariate Toolbox and have some basic familiarity with MATLAB.
 
