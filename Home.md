@@ -17,7 +17,4 @@ For reviews of the motivation, logic, and implementation of mass univariate stat
 * Luck, S.J. (2014). [The mass univariate approach and permutation statistics](https://mitpress.mit.edu/sites/default/files/Ch_13_Mass_Univariate_and_Permutations_0.pdf).
 * Groppe, D. M., Urbach, T. P., & Kutas, M. (2011). Mass univariate analysis of event-related brain potentials/fields I: A critical tutorial review. *Psychophysiology, 48*(12), 1711-1725.
 
-For introduction to the functionality and usage of the Mass Univariate Toolbox, see: 
-http://www.openwetware.org/wiki/Mass_Univariate_ERP_Toolbox
-
 Please contact Eric Fields (Eric.Fields@tufts.edu) with any issues.
