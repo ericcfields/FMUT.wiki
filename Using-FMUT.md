@@ -38,7 +38,7 @@ If you would like to produce an output spreadsheet after a test has already been
 
 If you would like to produce an FMUT-style output spreadsheet for t-test results from the MUT, you can use the `ttest2xls` function.
 
-NOTE FOR MAC AND LINUX USERS:
+### Note for Mac and Linux users
  
 Due to limitations with MATLAB’s xlswrite function, FMUT is distributed with a third-party function (`xlwrite`) for writing to spreadsheets on non-Windows system. This function seems to work for basic output purposes, but I haven’t tested it nearly as much as the Windows equivalent. 
 
