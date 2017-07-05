@@ -4,4 +4,4 @@ For the FMUT to work, you need to have MATLAB and you must have [EEGLAB](https:/
 
 # Installation
 
-The latest release an installation instructions can be found at: https://github.com/ericcfields/FMUT/releases
+The latest release and installation instructions can be found at: https://github.com/ericcfields/FMUT/releases
