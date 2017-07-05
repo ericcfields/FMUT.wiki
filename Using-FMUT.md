@@ -24,22 +24,27 @@ Instead of specifying a single bin, for FMUT functions you must provide the bins
 
 A cluster mass test of this design can be conducted with the following:
 
-`GND = FclustGND(GND, 'bins', 1:6, 'factor_names', {'Frequency', 'Priming'}, ...   
-'factor_levels', [3, 2])`
-
-‘bins’ specifies that bins 1 through 6 contain the six conditions of the 3 x 2 design. For ‘factor_names’ and ‘factor_levels’, the factors are listed in fastest to slowest moving order within the bins specified. (Of course, you will likely want to specify other inputs as well, but these are the same or very similar to the MUT `clustGND` function.)
+`GND = FclustGND(GND, 'bins', 1:6, 'factor_names', {'Frequency', 'Priming'}, ...`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`'factor_levels', [3, 2])`
+  
+  
+`'bins', 1:6` specifies that bins 1 through 6 contain the six conditions of the 3 x 2 design. (In MATLAB `1:6` is short hand for the array `[1, 2, 3, 4, 5, 6]`. If you have non-consecutive bins you can specify them via the full array notation.)  
+  
+For the `'factor_names'` and `'factor_levels'` inputs, the factors are listed in fastest to slowest moving order within the bins specified.  
+  
+(Of course, you will likely want to specify other inputs as well. Take a look at `>>help FclustGND` to see the full set of options.)
 
 # Output
 
 The output to file option for FMUT functions is a little different than for MUT functions. Instead of outputting to an ASCII file, FMUT functions output to a spreadsheet. This allows for outputting the full results of factorial ANOVAs in a usable and readable fashion.
 
-When using the ‘output_file’ option, you will need to specify the name of a .xlsx file. This spreadsheet will contain the full results including the design and options of the test, cluster statistics and ids, *F*-values, and *p*-values. It should also be formatted for convenient viewing (but see below). 
+When using the `'output_file'` option, you will need to specify the name of a .xlsx file. This spreadsheet will contain the full results including the design and options of the test, cluster statistics and ids, *F*-values, and *p*-values. It should also be formatted for convenient viewing (but see below). 
 
 You may find it easier to view and work with the results in this spreadsheet than in MATLAB. This spreadsheet is also intended be something that can be included as supplementary materials with publications to report full results.
 
 If you would like to produce an output spreadsheet after a test has already been run and stored in the GND variable, you can use the `Ftest2xls` function. 
 
-If you would like to produce an FMUT-style output spreadsheet for t-test results from the MUT, you can use the `ttest2xls` function.
+If you would like to produce an FMUT-style output spreadsheet for *t*-test results from the MUT, you can use the `ttest2xls` function.
 
 ### Note for Mac and Linux users
  
@@ -48,4 +53,4 @@ Due to limitations with MATLAB’s xlswrite function, FMUT is distributed with a
 One issue with this solution is that the code that applies formatting to spreadsheet output has problems working with `xlwrite` created spreadsheets. As a result, spreadsheets are output without formatting applied by default. Here is a slightly annoying work-around if you want to add the formatting:
 1. Create the spreadsheet without formatting (this is the default on non-Windows systems).
 2. Open the spreadsheet in Excel and re-save it (this fixes some issues with the way formatting is encoded).
-3. Run `format_xls(‘filepath/your_spreadsheet.xlsx’)` at the MATLAB command line.
+3. Run `format_xls('filepath/your_spreadsheet.xlsx')` at the MATLAB command line.
