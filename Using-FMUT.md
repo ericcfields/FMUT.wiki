@@ -25,7 +25,7 @@ Instead of specifying a single bin, for FMUT functions you must provide the bins
 A cluster mass test of this design can be conducted with the following:
 
 `GND = FclustGND(GND, 'bins', 1:6, 'factor_names', {'Frequency', 'Priming'}, ...   
-&nbsp;&nbsp;'factor_levels', [3, 2])`
+factor_levels', [3, 2])`
 
 ‘bins’ specifies that bins 1 through 6 contain the six conditions of the 3 x 2 design. For ‘factor_names’ and ‘factor_levels’, the factors are listed in fastest to slowest moving order within the bins specified. (Of course, you will likely want to specify other inputs as well, but these are the same or very similar to the MUT `clustGND` function.)
 
