@@ -3,8 +3,9 @@
 **IMPORTANT NOTE:** This is a beta version of this software. Do not assume the results are accurate without further independent testing. Please report any bugs, problems, issues, or suggestions to  Eric.Fields@tufts.edu  
 
 **If you use the toolbox to perform analyses or to produce figures used in a publication, please cite it.** We are currently working on a paper explaining and motivating the tests implemented in the FMUT and providing simulation results of their Type I error rate and power. For now, you can cite the software directly:
+* Fields, E. C. (2017). Factorial Mass Univariate ERP Toolbox [Computer software]. Available from: https://github.com/ericcfields/FMUT/releases
 
-Fields, E. C. (2017). Factorial Mass Univariate ERP Toolbox [Computer software]. Available from: https://github.com/ericcfields/FMUT/releases
+The FMUT is a work in progress with regular bug fixes and feature additions. To be notified of updates and future releases, please join the [Mass Univariate Toolbox users group](http://www.openwetware.org/wiki/Mass_Univariate_ERP_Toolbox#Users_Group).
 
 ## Background and general introduction
 
