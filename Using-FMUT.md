@@ -1,3 +1,5 @@
+The FMUT uses the GND structure of the Mass Univariate ERP Toolbox (MUT). FMUT functions also use the same basic syntax and many of the same options as similar MUT functions. Information available in the MUT documentation will not be repeated below, so it is highly recommended you read [the MUT tutorial](http://www.openwetware.org/wiki/Mass_Univariate_ERP_Toolbox:_Tutorial) before reading this documentation.
+
 # Performing statistical tests
 
 The FMUT implements one-way and factorial within-subject ANOVAs. Between subjects factors are not currently supported, although there are plans to add them in future versions.
