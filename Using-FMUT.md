@@ -1,4 +1,6 @@
-The FMUT uses the GND structure of the Mass Univariate ERP Toolbox (MUT). FMUT functions also use the same basic syntax and many of the same options as similar MUT functions. Information available in the MUT documentation will not be repeated below, so it is highly recommended you read [the MUT tutorial](http://www.openwetware.org/wiki/Mass_Univariate_ERP_Toolbox:_Tutorial) before reading this documentation.
+The FMUT uses the GND structure of the Mass Univariate ERP Toolbox (MUT). FMUT functions also use the same basic syntax and many of the same options as similar MUT functions. 
+
+Information available in the MUT documentation will not be repeated below, so it is highly recommended you read [the MUT tutorial](http://www.openwetware.org/wiki/Mass_Univariate_ERP_Toolbox:_Tutorial) before reading this documentation.
 
 # Performing statistical tests
 
@@ -27,12 +29,13 @@ A cluster mass test of this design can be conducted with the following:
 `GND = FclustGND(GND, 'bins', 1:6, 'factor_names', {'Frequency', 'Priming'}, ...`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`'factor_levels', [3, 2])`
   
-  
 `'bins', 1:6` specifies that bins 1 through 6 contain the six conditions of the 3 x 2 design. (In MATLAB `1:6` is short hand for the array `[1, 2, 3, 4, 5, 6]`. If you have non-consecutive bins you can specify them via the full array notation.)  
   
 For the `'factor_names'` and `'factor_levels'` inputs, the factors are listed in fastest to slowest moving order within the bins specified.  
   
-(Of course, you will likely want to specify other inputs as well. Take a look at `>>help FclustGND` to see the full set of options.)
+Of course, you will likely want to specify other inputs as well. Take a look at `>>help FclustGND` to see the full set of options.
+
+The other main functions specify the ANOVA model in the same way, but have a different set of other options. See `>>help FmaxGND` and `>>help FfdrGND`.
 
 # Output
 
