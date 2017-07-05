@@ -1,0 +1,48 @@
+For more information and a full list of features for each function type `>> help FUNCTION NAME HERE` at the command prompt in MATLAB.
+
+# Main Functions
+
+Function | Description
+------------ | ------------
+`FclustGND` | Cluster mass test for one-way and factorial ANOVA. Similar to the MUT function clustGND.
+`FfdrGND` | FDR based correction for factorial ANOVA. Similar to the MUT function tfdrGND.
+`FmaxGND` | Fmax test for one-way and factorial ANOVA. Similar to the MUT function tmaxGND.
+
+# Sub-functions
+
+These are generally not called directly.
+
+Function | Description
+------------ | ------------
+`calc_Fclust` | Sub-function to calculate an effect for cluster mass tests. Called by FclustGND.
+`calc_Fmax` | Sub-function to calculate an effect for Fmax tests. Called by FmaxGND.
+`calc_param_ANOVA` | Sub-function calculating a parametric ANOVA at each time point and electrode with various multiple comparison correction options. Called by FfdrGND.
+`F_sig_raster` | An F-test version of the MUT sig_raster function.
+`fmut.py` | Python module for FMUT. Provides a function to format spreadsheet output.
+`format_xls` | MATLAB function for applying formatting to FMUT spreadsheet output. Wrapper for fmut.py, py_fmut.exe (Windows), or py_fmut (Mac).
+`Ftest2xls` | Output F-test results to Excel. Called by all F-test functions when the ‘output_file’ option is used.
+`get_effects` | Sub-function that figures out all the effects (i.e., interactions and main effects) in a model and their labels based on the factor names.
+`get_int_res` | Calculate interaction residuals for approximate tests of interaction effects.
+`perm_rbANOVA` | Calculate permutation within-subjects ANOVA (F-observed and empirical F-distribution). 
+`py_addpath` | General purpose function for updating the Python import path from MATLAB.
+`reduce_data` | Reduce data across irrelevant factors or reduce data for exact tests of interactions.
+`ttest2xls` | Outputs t-test results (e.g., from tmaxGND or clustGND) to a spreadsheet in the style of FMUT functions.
+
+# Binaries
+
+Binary File | Description
+------------ | ------------
+py_fmut | PyInstaller bundled version of fmut.py that will work without a Python interpreter for Mac.
+py_fmut.exe | PyInstaller bundled version of fmut.py that will work without a Python interpreter for Windows.
+
+# Third party functions and libraries
+
+All third party code and libraries are released under permissive free and open source licenses. Licenses are distributed with FMUT.)
+
+Name | Description
+------------ | ------------
+Apache POI library | Java API for Microsoft Office documents. Called by xlrwite. See [here](https://poi.apache.org/).
+`xlwrite` | Function for writing to spreadsheets on non-Winows systems. See [here](https://www.mathworks.com/matlabcentral/fileexchange/38591-xlwrite--generate-xls-x--files-without-excel-on-mac-linux-win).
+
+
+
