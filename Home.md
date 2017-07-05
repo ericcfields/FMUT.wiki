@@ -4,7 +4,7 @@
 
 **If you use the toolbox to perform analyses or to produce figures used in a publication, please cite it.** We are currently working on a paper explaining and motivating the tests implemented in the FMUT and providing simulation results of their Type I error rate and power. For now, you can cite the software directly:
 
-Fields, E. C. (2017). Factorial Mass Univariate Toolbox [Computer software]. https://github.com/ericcfields/FMUT
+Fields, E. C. (2017). Factorial Mass Univariate Toolbox [Computer software]. Available from: https://github.com/ericcfields/FMUT/releases
 
 ## Background and general introduction
 
