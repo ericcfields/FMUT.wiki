@@ -21,7 +21,7 @@ Cluster A has a larger cluster mass statistic when *t*-scores are used, but clus
 
 Which approach is preferable will likely depend on the nature of the effect you are trying to detect. (Both will have the same Type I error rate, but the *F*-test approach may have greater power for effects with a larger peak. How big the difference is in practice is not clear.) For present purposes, the point is that `clustGND` and `FclustGND` will not give identical answers for the same pairwise comparison.
 
-If you are conducting pairwise tests to follow-up a main effect in an ANOVA, you probably want to test the pairwise contrasts in the same way you tested the original main effect. Otherwise, it may be different to interpret the pattern and (spatial and temporal) distribution of the pairwise comparisons in light of the main effect. I would therefore recommend that you use ANOVA (and therefore `FclustGND`) rather than *t*-tests to conduct pairwise follow-ups of main effects when using the cluster mass approach.
+If you are conducting pairwise tests to follow-up a main effect in an ANOVA, you probably want to test the pairwise contrasts in the same way you tested the original main effect. Otherwise, it may be difficult to interpret the pattern and (spatial and temporal) distribution of the pairwise results in light of the main effect. I would therefore recommend that you use ANOVA (and therefore `FclustGND`) rather than *t*-tests to conduct pairwise follow-ups of main effects when using the cluster mass approach.
 
 ## Multiple comparisons correction for pairwise follow-up tests
 
