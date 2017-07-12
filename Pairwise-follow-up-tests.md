@@ -29,6 +29,6 @@ When multiple pairwise tests are conducted to follow-up an omnibus main effect, 
 
 The FMUT does not currently include functions for applying such multiple comparisons corrections.
 
-However, some common corrections can be applied to directly to p-values (e.g., Bonferroni or Dunn-Šidák) and thus are easy for researchers to apply themselves to results from FMUT functions. 
+However, some common corrections can be applied to directly to *p*-values (e.g., Bonferroni or Dunn-Šidák) and thus are easy for researchers to apply themselves to results from FMUT functions. 
 
 For detailed discussion of follow-up tests and multiple comparisons, see [Kirk (2013), Ch. 5](./References-and-Further-Reading#general-background-on-anova-and-related-issues).
