@@ -10,7 +10,7 @@ This also holds true for the *t*max/*F*max and FDR approaches. You can conduct p
 
 First, the MUT function `clustGND` forms separate positive and negative clusters. Because *F*-values are squared and always positive, there are only positive clusters for `FclustGND`. If a positive and negative cluster were temporally or spatially adjacent, they would be separate clusters for `clustGND` but one large cluster for `FclustGND`.
 
-Second, as noted above, in the pairwise case, F-values are squared t-scores. Since the squaring occurs before the scores are summed to form a cluster mass statistic, the values don’t contribute in the same way to *t*-based and *F*-based cluster mass statistics. Compare the two simple clusters below
+Second, as noted above, in the pairwise case, *F*-values are squared *t*-scores. Since the squaring occurs before the scores are summed to form a cluster mass statistic, the values don’t contribute in the same way to *t*-based and *F*-based cluster mass statistics. Compare the two simple clusters below
 
 Cluster | *t*-scores | *F*-scores | *t* cluster mass | *F* cluster mass
 --- | --- | --- | --- | ---
