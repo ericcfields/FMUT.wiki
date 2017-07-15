@@ -4,15 +4,15 @@ Information available in the MUT documentation will not be repeated below, so it
 
 # Performing statistical tests
 
-The FMUT implements one-way and factorial within-subject ANOVAs. Between subjects factors are not currently supported, although there are plans to add them in future versions.
+The FMUT implements one-way and factorial within-subject ANOVAs. Between subjects factors will be supported in future releases.
 
 *F*max, cluster mass, and several false discovery rate (FDR) corrections are supported. These are implemented as functions that closely mirror the `tmaxGND`, `clustGND`, and `tfdrGND` functions from the MUT. Most of the options are the same as for those functions, so I will not review them here. The documentation for each function with a full list of options can be seen by typing 
 `>> help FUNCTION NAME HERE`
-at the MATLAB command line. Below I review how usage of these functions differs from the t-test versions in the MUT.
+at the MATLAB command line. Below I review how usage of these functions differs from the *t*-test versions in the MUT.
 
 ## Specifying the model
 
-The MUT implements all tests as one-sample t-tests. To test the difference between two conditions, you must first make a difference wave representing the effect you want to test.
+The MUT implements all tests as one-sample *t*-tests. To test the difference between two conditions, you must first make a difference wave representing the effect you want to test.
 
 For more complex factorial designs, it is often not possible to reduce effects to a single difference wave. The input to FMUT statistical functions is thus somewhat more complicated.
 
@@ -51,7 +51,7 @@ If you would like to produce an FMUT-style output spreadsheet for *t*-test resul
 
 ### Note for Mac and Linux users
  
-Due to limitations with MATLAB’s xlswrite function, FMUT is distributed with a third-party function (`xlwrite`) for writing to spreadsheets on non-Windows system. This function seems to work for basic output purposes, but I haven’t tested it nearly as much as the Windows equivalent. 
+Due to limitations with MATLAB’s `xlswrite` function, FMUT is distributed with a third-party function (`xlwrite`) for writing to spreadsheets on non-Windows system. This function seems to work for basic output purposes, but I haven’t tested it nearly as much as the Windows equivalent. 
 
 One issue with this solution is that the code that applies formatting to spreadsheet output has problems working with `xlwrite` created spreadsheets. As a result, spreadsheets are output without formatting applied by default. Here is a slightly annoying work-around if you want to add the formatting:
 1. Create the spreadsheet without formatting (this is the default on non-Windows systems).
