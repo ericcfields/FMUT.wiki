@@ -26,4 +26,4 @@ cluster mass | 500 - 900 | 0.053
 Fmax | 0 - 300 | 0.052
 Fmax | 500 - 900 | 0.058
  
-Adapted from: Fields, E. C. (2017). Event-related potential and functional MRI studies of emotion and self-relevance (Doctoral Dissertation). Tufts University, Medford, MA.
+Adapted from: Fields, E. C. (2017). *Event-related potential and functional MRI studies of emotion and self-relevance* (Doctoral Dissertation). Tufts University, Medford, MA.
