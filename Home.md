@@ -13,6 +13,16 @@ The Factorial Mass Univariate ERP Toolbox (FMUT) is an extension to David Groppe
 
 You will find a lot of useful information that goes beyond what it is available here in the [documentation and tutorial for the Mass Univariate Toolbox](http://www.openwetware.org/wiki/Mass_Univariate_ERP_Toolbox). I strongly recommend that you read that material if you will be conducting mass univariate analyses and using the FMUT.
 
+## Contents of documentation
+
+* [**Home page**](.)
+* [**Mass univariate statistics and corrections**](./Mass-univariate-statistics-and-corrections)
+* [**FMUT Installation**](./FMUT-Installation)
+* [**Using FMUT**](./Using-FMUT)
+* [**Simulation Results**](./Simulation-Results)
+* [**List of Functions**](./List-of-Functions)
+* [**References and Further Reading**](./References-and-Further-Reading)
+
 ### Funding Note
 
 This software was developed in the NeuroCognition of Language Lab at Tufts University. Development was supported by by NIMH (R01 MH071635) and NICHD (R01 HD082527) to Gina Kuperberg.
