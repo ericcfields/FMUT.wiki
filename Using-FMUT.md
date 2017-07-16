@@ -7,10 +7,10 @@
   * [Within-subjects factors](./Using-FMUT#within-subjects-factors)
   * [Between-subjects factors](./Using-FMUT#between-subjects-factors)
 * [Options and reccomendations](./Using-FMUT#options-and-recommendations)
-  * Options for all tests
-  * Options for FDR tests
-  * Options for permutation-based tests
-  * Options for cluster mass tests
+  * [Options for all tests](./Using-FMUT#options-for-all-tests)
+  * [Options for FDR tests](./Using-FMUT#options-for-fdr-tests)
+  * [Options for permutation-based tests](./Using-FMUT#options-for-permutation-based-tests)
+  * [Options for cluster mass tests](./Using-FMUT#options-for-cluster-mass-tests)
 * [Output](./Using-FMUT#output)
   * [The F_tests struct](./Using-FMUT#the-f_tests-struct)
   * [Command window output and ploting](./Using-FMUT#command-window-output-and-plotting)
