@@ -1,5 +1,5 @@
 ## FMUT Documentation
-* [**Background and Introduction**](.)
+* [**Home page**](.)
 * [**Mass univariate statistics and corrections**](./Mass-univariate-statistics-and-corrections)
 * [**FMUT Installation**](./FMUT-Installation)
 * [**Using FMUT**](./Using-FMUT)
