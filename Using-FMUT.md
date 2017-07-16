@@ -4,6 +4,8 @@
   
 [**Performing statistical tests**](./Using-FMUT#performing-statistical-tests)
 * [Specifying the model](./Using-FMUT#specifying-the-model)
+  * [Within-subjects factors](./Using-FMUT#within-subjects-factors)
+  * [Between-subjects factors](./Using-FMUT#between-subjects-factors)
 * [Options and reccomendations](./Using-FMUT#options-and-recommendations)
 * [Output](./Using-FMUT#output)
   * [The F_tests struct](./Using-FMUT#the-f_tests-struct)
