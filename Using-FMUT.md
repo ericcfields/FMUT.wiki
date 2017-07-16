@@ -10,6 +10,8 @@
   * [Command window output and ploting](./Using-FMUT#command-window-output-and-plotting)
   * [Output to spreadsheet](./Using-FMUT#output-to-spreadsheet) 
 * [Pairwise follow-ups](./https://github.com/ericcfields/FMUT/wiki/Using-FMUT#pairwise-follow-ups)
+  * [*t*-tests vs. *F*-tests](./Using-FMUT#t-tests-versus-f-tests)
+  * [Multiple comparisons correction for pairwise follow-up tests](./Using-FMUT#multiple-comparisons-correction-for-pairwise-follow-up-tests)
 
 # The GND and GRP structures
 
