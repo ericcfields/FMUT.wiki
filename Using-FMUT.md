@@ -7,6 +7,10 @@
   * [Within-subjects factors](./Using-FMUT#within-subjects-factors)
   * [Between-subjects factors](./Using-FMUT#between-subjects-factors)
 * [Options and reccomendations](./Using-FMUT#options-and-recommendations)
+  * Options for all tests
+  * Options for FDR tests
+  * Options for permutation-based tests
+  * Options for cluster mass tests
 * [Output](./Using-FMUT#output)
   * [The F_tests struct](./Using-FMUT#the-f_tests-struct)
   * [Command window output and ploting](./Using-FMUT#command-window-output-and-plotting)
@@ -83,11 +87,38 @@ As an example, imagine you are conducting the Frequency x Priming paradigm descr
 
 ## Options and recommendations
 
-There are a number of options and choices to be made for each the three main mass univariate approaches. This section describes those options and gives some recommendations where relevant.
+There are a number of options and choices to be made for each of the three main mass univariate approaches. 
 
-TO BE COMPLETED. 
+You can see the list of options for each function with a brief description by entering `>>help FUNCTION NAME HERE` at the MATLAB command line. You don't need to specify all of these optional inputs, as many have defaults that you will not need to change.
 
-You can see the list of options for each function with a brief description by entering `>>help FUNCTION NAME HERE` at the MATLAB command line.
+This section describes those options and defaults and gives some recommendations where relevant.
+
+### Options for all tests
+
+* `time_wind`: The time window within which to conduct the test. For example, `[500, 800]` specifies that you want the test conducted at all time points between 500 and 00 ms (or the mean amplitude between those points if the `mean_wind` option specified). For *F*max and FDR functions, you can specify multiple time windows by separating them with a semicolon: e.g., `[300, 500; 501, 800]`. *Default*: zero to the end of the epoch. *Recommendation*:  Restricting the time window will result in greater power. However, if an effect appears outside the time window you selected, you will not be able to analyze it without inflating the Type I error rate. You will generally have enough a priori information or hypotheses to provide some restriction in the time window you are interested in--i.e., except in the case of completely exploratory studies, you rarely want to conduct an analysis across the entire epoch. How to best balance flexibility and power depends heavily on your design, hypotheses, and a priori knowledge about the temporal location of the effects you want to detect.
+* `mean_wind`: If `'yes'`, the test will be conducted on the mean amplitude inthe time window provided rather than each individual time point. *Default*: `'No'`. *Recommendation*: For cluster mass tests, simulations suggest that using mean amplitude may actually *decrease* power, at least for relatively long-lasting effects. For *F*max and FDR, using the mean_wind option will increase power, but will sacrifice flexibility. How to best balance flexibility and power depends heavily on your design, hypotheses, and a priori knowledge about the temporal location of the effects you want to detect.
+* `exclude_chans`: Name of channels to exclude from the test, e.g., `{'HEOG', 'VEOG', 'A1'}`. *Default*: Use all channels. *Recommendation*: You should make sure to exclude any non-data channels from you test. Like with the time window option above, you can also use this option to define a spatial ROI, which will increase power in comparison to looking for effects at all electrodes. However, if an effect appears outside the ROI you selected, you will not be able to analyze it without inflating the Type I error rate. How to best balance flexibility and power depends heavily on your design, hypotheses, and a priori knowledge about the temporal location of the effects you want to detect.
+* `include_chans`: Same as `exclude_chans`, except the input given are the channels you want to use in the test. You cannot use both `include_chans` and `exclude_chans`.
+* `plot_raster`: If `'yes'`, a raster plot will be generated for each effect. *Default*: `'yes'`.
+* `save_GND` or `save_GRP`: If `'yes'`, the GND or GRP variable will be saved to disk. *Default*: User is prompted about whether to save when the test ends.
+* `verblevel`: A value 0 through 3 which specifies how much information will be reported at the command window. If `0`, only errors and warnings will be reported. *Default*: `2`.
+
+### Options for FDR tests
+
+* `q`: The expected false discovery rate proportion. *Default*: 0.05.
+* `method`: Which of the three main FDR corrections to use. `'bh'` is the classic Benjamini & Hochberg (1995) procedure, which is guaranteed to control FDR when the tests are independent or positively dependent (e.g., positively correlated Gaussians). `'by'` is a much more conservative version that always controls FDR (regardless of the dependency structure of the tests--Benjamini & Yekutieli, 2001). `'bky`' is a "two-stage" version that is more powerful when a lot of the null hypotheses are false (Benjamini, Krieger, & Yekutieli, 2006).  `'bky'` is guaranteed to control FDR when the tests are independent and tends to be slightly less powerful than `'bh'` when few or no null hypothese are false. *Default:* `'bh'`. *Recommendation*: See [Groppe et al. (2011a)](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data).
+
+### Options for permutation-based tests
+
+* `n_perm`: Number of permutations used to estimate the null distribution. *Default*: 10,000. *Recommendation*: [Manly (1997)](./References-and-Further-Reading#permutation-and-resampling-statistics) recommends at least 1,000 permutations for tests with an alpha of 0.05 and 5,000 permutations for tests with an alpha of 0.01. However, these recommendations were written when computing power was much less than it is now, and estimates of *p*-values can still be somewhat noisy. With modern computers, it is easy to do many more permutations. The default of 10,000 will give quite good estimates. For results I intend to publish or present, I usually use at least 100,000 permutations. For complex designs, this may take a few hours, but it easy to simply run it overnight.
+* `alpha`: The family-wise alpha of the test. See [Mass Univariate Statistics and Corrections](./Mass-univariate-statistics-and-corrections) for a description of how family-wise error control operates for each test. *Default*: 0.05.
+* `reproduce_test`: Since permutation tests are based on a random subset of all the possible permutations, each time you run the test, even with the same data, the results will be slightly different (the difference will be smaller the more permutations you use--see above). This option sets the random number generator of the computer to exactly reproduce a previous test. For example, `'reproduce_test', 2` will reproduce the test in `GND.F_tests(2)` (assuming all the other options are also set the same). This is mostly useful for testing purposes. *Default*: `0`.
+
+### Options for cluster mass tests
+
+* `thresh_p`: The uncorrected p-value threshold for including an elecrode/time point in a cluster. *Default*: 0.05. *Recommendation*: In theory different thresholds might yield maximum power for different kinds of effects (e.g., more short-lived effects with large peak values versus long-lived effects with smaller peaks). In practice this has not been examined and nearly all research and simulations using the cluster mass test have used a threshold of 0.05, so you probably should too.
+* `chan_hood`: Defines which electrodes are considered neighbors for the purpose of clustering. Generally you provide a value giving the maximum distance between neighboring electrodes. The units of this value depend on the units of your chanlocs information; e.g., it may be in percentage of the radius of the head, millimeters, or some other value. This value if used to create a # electrodes x # electrodes chan_hood matrix. This matrix gives boolean values indicating whether channel pairs are neighbors. For example if `chan_hood(3, 20) == 1`, then channels 3 and 20 are neighbors; if it is `0`, they are not. You input this matrix directly as the `chan_hood` argument rather than providing a distance value. *Default*: 0.61 *Recommendation*: Use common sense. Electrodes that are intuitively adjacent should be neighbors. You will likely use smaller values or a 128 electrode array than a 32 electrode array, so there is not universal default. To create a chan_hood matrix from a distance value, you can use the MUT function `spatial_neighbors`. You can play around with different values until the resulting matrix makes sense (although, of course, it would **not** be apppropriate to try different values and see which one gives the most desirable statistical results!).
+* `head_radius`: The radius of the head in whatever units the Cartesian coordinates in GND.chanlocs are in. This is used to convert scalar values of chan_hood into centimeters. *Default*: Estimated from chanlocs. 
 
 ## Output
 
