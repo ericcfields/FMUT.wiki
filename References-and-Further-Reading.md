@@ -7,7 +7,11 @@
 ## The issue of multiple comparisons and biased statistics in ERP analysis
 
 * Kilner, J. M. (2013). Bias in a common EEG and MEG statistical analysis and how to avoid it. *Clinical Neurophysiology, 124*(10), 2062-2063.  
-* Luck, S. J., & Gaspelin, N. (2017). How to get statistically significant effects in any ERP experiment (and why you shouldn't). *Psychophysiology, 54*(1), 146-157.   
+* Luck, S. J., & Gaspelin, N. (2017). How to get statistically significant effects in any ERP experiment (and why you shouldn't). *Psychophysiology, 54*(1), 146-157.
+
+## Power, multiple comparisons, researcher degrees of freedom, and replicability
+
+TBD   
 
 ## Permutation and resampling statistics
 
