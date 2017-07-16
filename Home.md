@@ -16,7 +16,7 @@ You will find a lot of useful information that goes beyond what it is available 
 ## Documentation Contents
 
 * [**Home page**](.)
-* [**Mass univariate statistics and corrections**](./Mass-univariate-statistics-and-corrections)
+* [**Mass Univariate Statistics and Corrections**](./Mass-univariate-statistics-and-corrections)
 * [**FMUT Installation**](./FMUT-Installation)
 * [**Using FMUT**](./Using-FMUT)
 * [**Simulation Results**](./Simulation-Results)
