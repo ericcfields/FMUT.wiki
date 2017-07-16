@@ -23,7 +23,17 @@ A GRP struct gathers the data from multiple groups, each with their own GND and 
 
 # Performing statistical tests
 
-The FMUT implements one-way and factorial within-subject ANOVAs. Between subjects factors will be supported in future releases. *F*max, cluster mass, and several false discovery rate (FDR) corrections are supported (see [Mass Univariate Statistics and Corrections](./Mass-Univariate-Statistics-and-Corrections)). 
+The FMUT implements one-way and factorial within-subject ANOVAs. Between subjects factors will be supported in future releases. *F*max, cluster mass, and several false discovery rate (FDR) corrections are supported (see [Mass Univariate Statistics and Corrections](./Mass-Univariate-Statistics-and-Corrections)).
+
+The main functions of FMUT are:
+* `FmaxGND`: *F*max test for fully within-subjects designs
+* `FmaxGRP`: *F*max test for designs with a between-subjects factor
+* `FclustGND`: Cluster mass test for fully within-subjects designs
+* `FclustGRP`: Cluster mass test for designs with a between-subjects factor
+* `FfdrGND`: FDR corrected mass univariate test for fully within-subjects designs
+* `FfdrGRP`: FDR corrected mass univariate test for designs with a between-subjects factor
+
+For more information on these tests see [Mass Univariate Statistics and Corrections](./Mass-univariate-statistics-and-corrections) and [References and Further Reading](./References-and-Further-Reading).
 
 The sections below describe how to specify the ANOVA model and the various options for these tests.
 
@@ -54,7 +64,9 @@ For the `'factor_names'` and `'factor_levels'` inputs, the factors are listed in
 
 There are a number of options and choices to be made for each the three main mass univariate approaches. This section describes those options and gives some recommendations where relevant.
 
-TO BE COMPLETED
+TO BE COMPLETED. 
+
+You can see the list of options for each function with a brief description by entering `>>help FUNCTION NAME HERE` at the MATLAB command line.
 
 ## Output
 
