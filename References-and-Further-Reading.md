@@ -11,7 +11,10 @@
 
 ## Power, multiple comparisons, researcher degrees of freedom, and replicability
 
-TBD   
+* Button, K. S., Ioannidis, J. P. A., Mokrysz, C., Nosek, B. A., Flint, J., Robinson, E. S. J., et al. (2013). Power failure: Why small sample size undermines the reliability of neuroscience. *Nature Reviews Neuroscience, 14*(5), 365-376.
+* Colquhoun, D. (2014). An investigation of the false discovery rate and the misinterpretation of *p*-values. *Royal Society Open Science, 1*(140216).
+* Ioannidis, J. P. A. (2005). Why most published research findings are false. *PLOS Medicine, 2*(8), 696-701.
+* Simmons, J. P., Nelson, L. D., & Simonsohn, U. (2011). False-positive psychology: Undisclosed flexibility in data collection and analysis allows presenting anything as significant. *Psychological Science, 22*(11), 1359-1366. 
 
 ## Permutation and resampling statistics
 
