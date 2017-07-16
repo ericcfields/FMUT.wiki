@@ -2,14 +2,14 @@
 
 [**The GND and GRP structures**](./Using-FMUT#the-gnd-and-grp-structures)
   
-**Performing statistical tests**
-* Specifying the model
-* Options and reccomendations
-* Output
-  * The F_tests struct
-  * Command window output and ploting
-  * Output to spreadsheet 
-* Pairwise follow-ups
+[**Performing statistical tests**](./Using-FMUT#performing-statistical-tests)
+* [Specifying the model](./Using-FMUT#specifying-the-model)
+* [Options and reccomendations](./Using-FMUT#options-and-recommendations)
+* [Output](./Using-FMUT#output)
+  * [The F_tests struct](./Using-FMUT#the-f_tests-struct)
+  * [Command window output and ploting](./Using-FMUT#command-window-output-and-plotting)
+  * [Output to spreadsheet](./Using-FMUT#output-to-spreadsheet) 
+* [Pairwise follow-ups](./https://github.com/ericcfields/FMUT/wiki/Using-FMUT#pairwise-follow-ups)
 
 # The GND and GRP structures
 
