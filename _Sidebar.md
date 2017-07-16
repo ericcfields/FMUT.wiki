@@ -1,7 +1,7 @@
 ## FMUT Documentation
 * [**Background and Introduction**](.)
 * [**FMUT Installation**](./FMUT-Installation)
-* [**Permutation tests for factorial ANOVA**](./Permutation-tests-for-factorial-ANOVA)
+* [**Mass univariate statistics and corrections**](./Mass-univariate-statistics-and-corrections)
 * [**Using FMUT**](./Using-FMUT)
 * [**Pairwise follow-ups**](./Pairwise-follow-up-tests)
 * [**Simulation Results**](./Simulation-Results)
