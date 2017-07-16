@@ -1,6 +1,6 @@
 ## Contents
 
-[**The GND and GRP structures**](.#the-gnd-and-grp-structures)
+[**The GND and GRP structures**](./Using-FMUT#the-gnd-and-grp-structures)
   
 **Performing statistical tests**
 * Specifying the model
