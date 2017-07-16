@@ -4,9 +4,12 @@ For more information and a full list of features for each function type `>> help
 
 Function | Description
 ------------ | ------------
-`FclustGND` | Cluster mass test for one-way and factorial ANOVA. Similar to the MUT function clustGND.
-`FfdrGND` | FDR based correction for factorial ANOVA. Similar to the MUT function tfdrGND.
-`FmaxGND` | Fmax test for one-way and factorial ANOVA. Similar to the MUT function tmaxGND.
+`FclustGND` | Cluster mass test for fully within-subjects designs.
+`FclustGRP` | Cluster mass tests for designs with a between-subjects factor.
+`FfdrGND` | FDR corrected mass univariate analysis for fully within-subjects designs.
+`FfdrGRP` | FDR corrected mass univariate analysis for designs with a between-subjects factor.
+`FmaxGND` | *F*max test for fully within-subjects designs.
+`FmaxGRP` | *F*max mass tests for designs with a between-subjects factor.
 
 # Sub-functions
 
@@ -14,19 +17,22 @@ These are generally not called directly.
 
 Function | Description
 ------------ | ------------
-`calc_Fclust` | Sub-function to calculate an effect for cluster mass tests. Called by FclustGND.
-`calc_Fmax` | Sub-function to calculate an effect for Fmax tests. Called by FmaxGND.
-`calc_param_ANOVA` | Sub-function calculating a parametric ANOVA at each time point and electrode with various multiple comparison correction options. Called by FfdrGND.
-`F_sig_raster` | An F-test version of the MUT sig_raster function.
+`calc_Fclust` | Sub-function to calculate an effect for cluster mass tests. Called by `FclustGND` and `FclustGRP`.
+`calc_Fmax` | Sub-function to calculate an effect for *F*max tests. Called by `FmaxGND` and `FmaxGRP`.
+`calc_param_ANOVA` | Sub-function calculating a parametric ANOVA at each time point and electrode with various multiple comparison correction options. Called by `FfdrGND` and `FfdrGRP`.
+`F_sig_raster` | An *F*-test version of the MUT `sig_raster` function.
 `fmut.py` | Python module for FMUT. Provides a function to format spreadsheet output.
 `format_xls` | MATLAB function for applying formatting to FMUT spreadsheet output. Wrapper for fmut.py, py_fmut.exe (Windows), or py_fmut (Mac).
-`Ftest2xls` | Output F-test results to Excel. Called by all F-test functions when the ‘output_file’ option is used.
+`Ftest2xls` | Output *F*-test results to Excel. Called by all *F*-test functions when the ‘output_file’ option is used.
 `get_effects` | Sub-function that figures out all the effects (i.e., interactions and main effects) in a model and their labels based on the factor names.
 `get_int_res` | Calculate interaction residuals for approximate tests of interaction effects.
-`perm_rbANOVA` | Calculate permutation within-subjects ANOVA (F-observed and empirical F-distribution). 
+`perm_crANOVA` | Calculate one-way between-subjects ANOVA (F-observed and empirical F-distribution).
+`perm_rbANOVA` | Calculate permutation within-subjects ANOVA (F-observed and empirical F-distribution).
+`perm_spANOVA` | Calculate permutation split plot (both within and between subjects factors) ANOVA (F-observed and empirical F-distribution). 
 `py_addpath` | General purpose function for updating the Python import path from MATLAB.
-`reduce_data` | Reduce data across irrelevant factors or reduce data for exact tests of interactions.
-`ttest2xls` | Outputs t-test results (e.g., from tmaxGND or clustGND) to a spreadsheet in the style of FMUT functions.
+`reduce_data` | Reduce data to simplest design that can be used to calculate an equivalent test.
+`report_results` | Report *F*-test results at the MATLAB command window.
+`ttest2xls` | Outputs *t*-test results (e.g., from `tmaxGND` or `clustGND`) to a spreadsheet in the style of FMUT functions.
 
 # Binaries
 
