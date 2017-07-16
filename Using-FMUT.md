@@ -43,6 +43,8 @@ The MUT implements all tests as one-sample *t*-tests. To test the difference bet
 
 For more complex factorial designs, it is often not possible to reduce effects to a single difference wave. The input to FMUT statistical functions is thus somewhat more complicated.
 
+### Within-subjects factors
+
 Instead of specifying a single bin, for FMUT functions you must provide the bins for all the conditions in your design. Let’s say you are interested in the effects of priming and corpus frequency on the ERPs elicited by words. Your study uses a 3 (Frequency: low, medium, high) X 2 (Priming: primed, unprimed) design and you want to conduct an ANOVA that will test the two main effects as well as the two-way interaction. In your GND, the bins representing the six relevant conditions are as follows:
 * Bin1: unprimed low frequency
 * Bin2: unprimed medium frequency
@@ -53,12 +55,29 @@ Instead of specifying a single bin, for FMUT functions you must provide the bins
 
 A cluster mass test of this design can be conducted with the following:
 
-`GND = FclustGND(GND, 'bins', 1:6, 'factor_names', {'Frequency', 'Priming'}, ...`  
+`GND = FclustGND(GND, 'bins', 1:6, ...`   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`'factor_names', {'Frequency', 'Priming'}, ...`    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`'factor_levels', [3, 2])`
   
 `'bins', 1:6` specifies that bins 1 through 6 contain the six conditions of the 3 x 2 design. (In MATLAB `1:6` is short hand for the array `[1, 2, 3, 4, 5, 6]`. If you have non-consecutive bins you can specify them via the full array notation.)  
   
-For the `'factor_names'` and `'factor_levels'` inputs, the factors are listed in fastest to slowest moving order within the bins specified.  
+For the `'factor_names'` and `'factor_levels'` inputs, the factors are listed in fastest to slowest moving order within the bins specified.
+
+### Between subjects factors
+
+Whenever you use `'FmaxGRP`, `FclustGRP`, or `FfdrGRP`, it is assumed that there is a between-subjects factor and this does not have to be explicitly specified. 
+
+FMUT only supports designs with a single between-subjects factor. By default, GRP-based functions will include all groups in your GRP variable as the levels of the between-subjects factor. If you would like to use only a subset of the groups, you can use the `'use_groups'` input.
+
+The name of the between-subjects factors defaults to 'Group'. If you would like to use a different name, you can use the `'bg_factor_name'` input.
+
+As an example, imagine you are conducting the Frequency x Priming paradigm described above and are interested in how these effects differ across age. You have three groups: teens, young adults, and older adults. You want to conduct a test with *only* the young adults and older adults. Here is the code for a cluster mass test of this design:
+
+`GRP = FclustGRP(GRP, 'use_groups', {'young_adults', 'old_adults'}, ...`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`'bg_factor_name', 'Age', ...`     
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`'bins', 1:6, ...`   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`'wg_factor_names', {'Frequency', 'Priming'}, ...`      
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`'wg_factor_levels', [3, 2])`  
 
 ## Options and recommendations
 
