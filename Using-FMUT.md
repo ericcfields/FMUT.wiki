@@ -154,7 +154,7 @@ The results of every FMUT test you run is stored in the `F_tests` field of your 
 
 By default, a summary of the test and results will be output at the MATLAB command window when you run a test. If you would like tests to run quietly, use the `'verblevel'` input (see above).
 
-If you would like to generate a report of a previously run tests, you can use the `report_results` function.
+If you would like to generate a report of a previously run test, you can use the `report_results` function.
 
 By default, a raster a plot summarizing the results for each effect will be generated when you run a test. If you do not want to see a raster plot, you can use the `'plot_raster'` function (see above). 
 
