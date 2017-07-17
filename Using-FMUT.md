@@ -45,6 +45,8 @@ The sections below describe how to specify the ANOVA model and the various optio
 
 ## Specifying the model
 
+### Within-subjects factors
+
 Let’s say you are interested in the effects of priming and corpus frequency on the ERPs elicited by words. Your study uses a 3 (Frequency: low, medium, high) X 2 (Priming: primed, unprimed) design and you want to conduct an ANOVA that will test the two main effects as well as the two-way interaction. In your GND, the bins representing the six relevant conditions are as follows:
 * Bin1: unprimed low frequency
 * Bin2: unprimed medium frequency
