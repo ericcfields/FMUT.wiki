@@ -29,7 +29,7 @@ A GRP struct gathers the data from multiple groups, each with their own GND and 
 
 # Performing statistical tests
 
-The FMUT implements one-way and factorial within-subject ANOVAs. Between subjects factors will be supported in future releases. *F*max, cluster mass, and several false discovery rate (FDR) corrections are supported (see [Mass Univariate Statistics and Corrections](./Mass-Univariate-Statistics-and-Corrections)).
+The FMUT implements one-way and factorial within-subjects, between-subjects, and split plot ANOVAs. *F*max, cluster mass, and several false discovery rate (FDR) corrections are supported (see [Mass Univariate Statistics and Corrections](./Mass-Univariate-Statistics-and-Corrections)).
 
 The main functions of FMUT are:
 * `FmaxGND`: *F*max test for fully within-subjects designs
