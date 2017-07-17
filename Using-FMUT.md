@@ -146,7 +146,7 @@ The results of every FMUT test you run is stored in the `F_tests` field of your 
 * **factors:** The names of all the factors in the ANOVA design
 * **factor_levels:** The number of levels of each factor in the ANOVA design
 * **time_wind:** The time window(s) tested
-* **used_tpt_ids:** All the sampling points used in the test
+* **used_tpt_ids:** All the samples used in the test. For example, if your sampling rate is 500 Hz and you have a 100 ms baseline, then a 300 to 500 ms time window is samples 201 to  301. The time point in ms of each sample can be found in `GND.time_pts`
 * **mean_wind:** Indicates whether the mean_wind option was used. If 'yes', the test was conducted on the mean amplitude across the time window(s) listed above rather than each individual time point
 * **include_chans:** Names of all electrodes included in the test
 * **used_chan_ids:** Index of all electrodes included in the test
