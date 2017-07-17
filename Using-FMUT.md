@@ -179,11 +179,11 @@ If you would like to generate a raster plot for a previously run test, you can u
 
 ### Output to spreadsheet
 
-The output to file option for FMUT functions is a little different than for MUT functions. Instead of outputting to an ASCII file, FMUT functions output to a spreadsheet. This allows for outputting the full results of factorial ANOVAs in a usable and readable fashion.
+FMUT functions can output the full results of your analysis to a spreadsheet by using the `'output_file'` input and specifying the name of an .xlsx file. 
 
-When using the `'output_file'` option, you will need to specify the name of a .xlsx file. This spreadsheet will contain the full results including the design and options of the test, cluster statistics and ids, *F*-values, and *p*-values. It should also be formatted for convenient viewing (but see below). 
+This spreadsheet will contain the full results including the design and options of the test, cluster statistics and ids, *F*-values, and *p*-values. It should also be formatted for convenient viewing (but see below for Mac and Linux users). You may find it easier to view and work with the results in this spreadsheet than in MATLAB.
 
-You may find it easier to view and work with the results in this spreadsheet than in MATLAB. This spreadsheet is also intended be something that can be included as supplementary materials with publications to report full results.
+This spreadsheet is also intended be something that can be included as supplementary materials with publications to report full results of mass univariate analyses (which are difficult to impossible to summarize or report completely in a paper).
 
 If you would like to produce an output spreadsheet after a test has already been run and stored in the GND variable, you can use the `Ftest2xls` function. 
 
