@@ -1,3 +1,13 @@
+## Contents
+
+* [The multiple comparisons problem in ERP research](./Mass-univariate-statistics-and-corrections#the-multiple-comparisons-problem-in-erp-research)
+* [The mass univariate approach](./Mass-univariate-statistics-and-corrections#the-mass-univariate-approach)
+* [Corrections](./Mass-univariate-statistics-and-corrections#corrections)
+  * [Permutation-based *F*max](./Mass-univariate-statistics-and-corrections#permutation-based-fmax)
+  * [Permutation-based cluster mass](./Mass-univariate-statistics-and-corrections#permutation-based-cluster-mass)
+  * [False discovery rate (FDR)](./Mass-univariate-statistics-and-corrections#false-discovery-rate-fdr)
+* [Permutation tests for factorial ANOVA](./Mass-univariate-statistics-and-corrections#permutation-tests-for-factorial-anova)
+
 # The multiple comparisons problem in ERP research
 
 When time windows or spatial ROIs for analysis are chosen on the basis of the observed data, this introduces an implicit multiple comparisons problem. It is as if the researchers performed a significance test at every possible time window and then chose only the most significant test to report. Obviously this significantly inflates the Type I error rate (see [Luck & Gaspelin, 2017](./References-and-Further-Reading#the-issue-of-multiple-comparisons-and-biased-statistics-in-erp-analysis)).
