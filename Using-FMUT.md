@@ -115,6 +115,7 @@ This section describes those options and defaults and gives some recommendations
 * **include_chans**: Same as `'exclude_chans'`, except the input given are the channels you want to use in the test. You cannot use both `'include_chans'` and `'exclude_chans'`.
 * **plot_raster**: If `'yes'`, a raster plot will be generated for each effect. *Default*: `'yes'`.
 * **save_GND** or `save_GRP`: If `'yes'`, the GND or GRP variable will be saved to disk. *Default*: User is prompted about whether to save when the test ends.
+* **output_file**: The name of an .xlsx file to output the results to. See [Output to spreadsheet](./Using-FMUT#output-to-spreadsheet) below. *Default*: No output.
 * **verblevel**: A value 0 through 3 which specifies how much information will be reported at the command window. If `0`, only errors and warnings will be reported. *Default*: `2`.
 
 ### Options for FDR tests
