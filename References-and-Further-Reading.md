@@ -1,3 +1,11 @@
+### Contents
+
+* [Introduction and overview of mass univariate statistics and corrections for ERP data](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)
+* [The issue of multiple comparisons and biased statistics in ERP analysis](./References-and-Further-Reading#the-issue-of-multiple-comparisons-and-biased-statistics-in-erp-analysis)
+* [Power, multiple comparisons, researcher degrees of freedom, and replicability](./References-and-Further-Reading#power-multiple-comparisons-researcher-degrees-of-freedom-and-replicability)
+* [Permutation and resampling statistics](./References-and-Further-Reading#permutation-and-resampling-statistics)
+* [Multiple comparison correction procedures](./References-and-Further-Reading#multiple-comparison-correction-procedures)
+
 ## Introduction and overview of mass univariate statistics and corrections for ERP data
 
 * Groppe, D. M., Urbach, T. P., & Kutas, M. (2011a). Mass univariate analysis of event-related brain potentials/fields I: A critical tutorial review. *Psychophysiology, 48*(12), 1711-1725.  
