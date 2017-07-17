@@ -99,9 +99,9 @@ GND = FmaxGND(GND, ...
               'alpha', 0.05);
 ```
 
-You can see the list of options for each function with a brief description by entering at the MATLAB command line:
+You can see the list of options for each function with a brief description by examining the function documentation. For example:
 ```matlab
->>help FUNCTION NAME HERE
+>>help FmaxGND
 ```
 You don't need to specify all of these optional inputs, as many have defaults that you will not need to change.
 
