@@ -204,7 +204,7 @@ One issue with this solution is that the code that applies formatting to spreads
 
 Let’s say you are comparing the ERPs elicited by neutral, positive, and negative words. You would likely first conduct an ANOVA examining the main effect of emotion. If this effect is significant, you may want to conduct pairwise follow-up tests to examine which conditions differ. For example, it may be that positive and negative words both elicit a larger late positive effect than neutral, but they don’t differ from each other.
 
-Putting aside the question of multiple comparisons across pairwise tests (see below), you would traditionally conduct these pairwise comparisons as *t*-tests. However, you could just as well conduct them as ANOVA. The answer would be the same. For the equivalent ANOVA and *t*-test, *F* = *t*^2 and the *p*-values are identical.
+Putting aside the question of multiple comparisons across pairwise tests (see below), you would traditionally conduct these pairwise comparisons as *t*-tests. However, you could just as well conduct them as ANOVA. The answer would be the same. For the equivalent ANOVA and *t*-test, *F* = *t*<sup>2</sup> and the *p*-values are identical.
 
 This also holds true for the *t*max/*F*max and FDR approaches. You can conduct pairwise tests using `tmaxGND` or `Fmax GND` and you should get the same answer. Similarly, `tfdrGND` and `FfdrGND` should give you the same answer.
 
