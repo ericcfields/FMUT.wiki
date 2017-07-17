@@ -45,13 +45,7 @@ The sections below describe how to specify the ANOVA model and the various optio
 
 ## Specifying the model
 
-The MUT implements all tests as one-sample *t*-tests. To test the difference between two conditions, you must first make a difference wave representing the effect you want to test.
-
-For more complex factorial designs, it is often not possible to reduce effects to a single difference wave. The input to FMUT statistical functions is thus somewhat more complicated.
-
-### Within-subjects factors
-
-Instead of specifying a single bin, for FMUT functions you must provide the bins for all the conditions in your design. Let’s say you are interested in the effects of priming and corpus frequency on the ERPs elicited by words. Your study uses a 3 (Frequency: low, medium, high) X 2 (Priming: primed, unprimed) design and you want to conduct an ANOVA that will test the two main effects as well as the two-way interaction. In your GND, the bins representing the six relevant conditions are as follows:
+Let’s say you are interested in the effects of priming and corpus frequency on the ERPs elicited by words. Your study uses a 3 (Frequency: low, medium, high) X 2 (Priming: primed, unprimed) design and you want to conduct an ANOVA that will test the two main effects as well as the two-way interaction. In your GND, the bins representing the six relevant conditions are as follows:
 * Bin1: unprimed low frequency
 * Bin2: unprimed medium frequency
 * Bin3: unprimed high frequency
