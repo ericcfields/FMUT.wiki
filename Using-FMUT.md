@@ -56,11 +56,12 @@ Let’s say you are interested in the effects of priming and corpus frequency on
 * Bin6: primed high frequency
 
 A cluster mass test of this design can be conducted with the following:
+```matlab
+GND = FclustGND(GND, 'bins', 1:6, ...  
+                'factor_names', {'Frequency', 'Priming'}, ...  
+                'factor_levels', [3, 2]);
+```
 
-`GND = FclustGND(GND, 'bins', 1:6, ...`   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`'factor_names', {'Frequency', 'Priming'}, ...`    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`'factor_levels', [3, 2])`
-  
 `'bins', 1:6` specifies that bins 1 through 6 contain the six conditions of the 3 x 2 design. (In MATLAB `1:6` is short hand for the array `[1, 2, 3, 4, 5, 6]`. If you have non-consecutive bins you can specify them via the full array notation.)  
   
 For the `'factor_names'` and `'factor_levels'` inputs, the factors are listed in fastest to slowest moving order within the bins specified.
@@ -75,11 +76,13 @@ The name of the between-subjects factors defaults to 'Group'. If you would like 
 
 As an example, imagine you are conducting the Frequency x Priming paradigm described above and are interested in how these effects differ across age. You have three groups: teens, young adults, and older adults. You want to conduct a test with *only* the young adults and older adults. Here is the code for a cluster mass test of this design:
 
-`GRP = FclustGRP(GRP, 'use_groups', {'young_adults', 'old_adults'}, ...`  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`'bg_factor_name', 'Age', ...`     
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`'bins', 1:6, ...`   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`'wg_factor_names', {'Frequency', 'Priming'}, ...`      
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`'wg_factor_levels', [3, 2])`  
+```matlab
+GRP = FclustGRP(GRP, 'use_groups', {'young_adults', 'old_adults'}, ...
+                'bg_factor_name', 'Age', ...
+                'bins', 1:6, ...
+                'wg_factor_names', {'Frequency', 'Priming'}, ...
+                'wg_factor_levels', [3, 2]);
+```
 
 ## Options and recommendations
 
