@@ -88,7 +88,11 @@ GRP = FclustGRP(GRP, 'use_groups', {'young_adults', 'old_adults'}, ...
 
 There are a number of options and choices to be made for each of the three main mass univariate approaches. 
 
-You can see the list of options for each function with a brief description by entering `>>help FUNCTION NAME HERE` at the MATLAB command line. You don't need to specify all of these optional inputs, as many have defaults that you will not need to change.
+You can see the list of options for each function with a brief description by entering
+```matlab
+>>help FUNCTION NAME HERE
+```
+at the MATLAB command line. You don't need to specify all of these optional inputs, as many have defaults that you will not need to change.
 
 This section describes those options and defaults and gives some recommendations where relevant.
 
