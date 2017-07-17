@@ -1,4 +1,7 @@
-For more information and a full list of features for each function type `>> help FUNCTION NAME HERE` at the command prompt in MATLAB.
+For more information and a full list of features for each function type, you can call the function documentation from the MATLAB command line. For example 
+```matlab
+>> help FmaxGND
+```
 
 # Main Functions
 
