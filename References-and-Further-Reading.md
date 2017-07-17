@@ -3,7 +3,9 @@
 * [Introduction and overview of mass univariate statistics and corrections for ERP data](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)
 * [The issue of multiple comparisons and biased statistics in ERP analysis](./References-and-Further-Reading#the-issue-of-multiple-comparisons-and-biased-statistics-in-erp-analysis)
 * [Power, multiple comparisons, researcher degrees of freedom, and replicability](./References-and-Further-Reading#power-multiple-comparisons-researcher-degrees-of-freedom-and-replicability)
+* [General background on ANOVA and related issues](./References-and-Further-Reading#general-background-on-anova-and-related-issues)
 * [Permutation and resampling statistics](./References-and-Further-Reading#permutation-and-resampling-statistics)
+* [Permutation tests for ANOVA, factorial designs, and multiple regression](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression)
 * [Multiple comparison correction procedures](./References-and-Further-Reading#multiple-comparison-correction-procedures)
 
 ## Introduction and overview of mass univariate statistics and corrections for ERP data
@@ -24,14 +26,14 @@
 * Ioannidis, J. P. A. (2005). Why most published research findings are false. *PLOS Medicine, 2*(8), 696-701.
 * Simmons, J. P., Nelson, L. D., & Simonsohn, U. (2011). False-positive psychology: Undisclosed flexibility in data collection and analysis allows presenting anything as significant. *Psychological Science, 22*(11), 1359-1366. 
 
+## General background on ANOVA and related issues
+
+* Kirk, R. E. (2013). *Experimental Design* (4th ed.). Thousand Oaks, CA: SAGE Publications.
+
 ## Permutation and resampling statistics
 
 * Good, P. I. (2005). *Permutation, parametric and bootstrap tests of hypotheses* (3rd ed.). New York, NY: Springer.  
 * Manly, B. F. J. (1997). *Randomization, bootstrap, and Monte Carlo methods in biology* (2nd ed.). London, UK: Chapman & Hall.
-
-## General background on ANOVA and related issues
-
-* Kirk, R. E. (2013). *Experimental Design* (4th ed.). Thousand Oaks, CA: SAGE Publications.
 
 ## Permutation tests for ANOVA, factorial designs, and multiple regression
 
@@ -43,7 +45,7 @@
 * Freedman, D., & Lane, D. (1983). A nonstochastic interpretation of reported significance levels. *Journal of Business & Economic Statistics, 1*(4), 292-298.  
 * Still, A. W., & White, A. P. (1981). The approximate randomization rest as an alternative to the F test in analysis of variance. *British Journal of Mathematical and Statistical Psychology, 34*(2), 243-252.
 
-**An initial paper on using the permutations of residuals method and Fmax method with ERP data**
+**An initial paper on using the permutations of residuals method and *F*max method with ERP data**
 * Wheldon, M. C., Anderson, M. J., & Johnson, B. W. (2007). Identifying treatment effects in multi-channel measurements in electroencephalographic studies: multivariate permutation tests and multiple comparisons. *Australian & New Zealand Journal of Statistics, 49*(4), 397-413.
 
 **Permutation tests and multiple comparisons for multiple regression and factorial designs with fMRI data**
