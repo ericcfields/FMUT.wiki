@@ -149,7 +149,7 @@ The results of every FMUT test you run is stored in the `F_tests` field of your 
 * **used_tpt_ids:** All the samples used in the test. For example, if your sampling rate is 500 Hz and you have a 100 ms baseline, then a 300 to 500 ms time window is samples 201 to  301. The time point in ms of each sample can be found in `GND.time_pts`
 * **mean_wind:** Indicates whether the mean_wind option was used. If 'yes', the test was conducted on the mean amplitude across the time window(s) listed above rather than each individual time point
 * **include_chans:** Names of all electrodes included in the test
-* **used_chan_ids:** Index of all electrodes included in the test
+* **used_chan_ids:** Index within `GND.chanlocs` of all electrodes included in the test
 * **mult_comp_method:** The multiple comparison correction used for the test
 * **n_perm:** For permutation-based tests, the number of permutations performed to estimate the null distribution
 * **desired_alphaORq:** The user specified family-wise alpha or false discovery rate
