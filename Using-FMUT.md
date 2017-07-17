@@ -86,13 +86,24 @@ GRP = FclustGRP(GRP, 'use_groups', {'young_adults', 'old_adults'}, ...
 
 ## Options and recommendations
 
-There are a number of options and choices to be made for each of the three main mass univariate approaches. 
+There are a number of options and choices to be made for each of the three main mass univariate approaches. All options are specified as keyword-input arguments to the main functions. For example, here is an *F*max analysis with several options specified:
 
-You can see the list of options for each function with a brief description by entering
+```matlab
+GND = FmaxGND(GND, ... 
+              'bins', 1:6, ... 
+              'factor_names', {'probability', 'emotion'}, ...
+              'factor_levels', [3, 2], ... 
+              'time_wind', [500, 800], ...
+              'include_chans', {'Fz', 'Cz', 'Pz'}, ... 
+              'n_perm', 1e4, ...
+              'alpha', 0.05);
+```
+
+You can see the list of options for each function with a brief description by entering at the MATLAB command line:
 ```matlab
 >>help FUNCTION NAME HERE
 ```
-at the MATLAB command line. You don't need to specify all of these optional inputs, as many have defaults that you will not need to change.
+You don't need to specify all of these optional inputs, as many have defaults that you will not need to change.
 
 This section describes those options and defaults and gives some recommendations where relevant.
 
