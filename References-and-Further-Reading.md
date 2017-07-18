@@ -32,23 +32,19 @@
 
 ## Permutation and resampling statistics
 
+### General
+
 * Good, P. I. (2005). *Permutation, parametric and bootstrap tests of hypotheses* (3rd ed.). New York, NY: Springer.  
 * Manly, B. F. J. (1997). *Randomization, bootstrap, and Monte Carlo methods in biology* (2nd ed.). London, UK: Chapman & Hall.
 
-## Permutation tests for ANOVA, factorial designs, and multiple regression
+### Permutation tests for ANOVA, factorial designs, and multiple regression
 
-**Good general overviews**
 * Anderson, M. J. (2001). Permutation tests for univariate or multivariate analysis of variance and regression. *Canadian Journal of Fisheries and Aquatic Sciences, 58*(3), 626-639.  
 * Anderson, M., & ter Braak, C. T. (2003). Permutation tests for multi-factorial analysis of variance. *Journal of Statistical Computation and Simulation, 73*(2), 85-113.
-
-**The original papers outlining the permutation of residuals method**
 * Freedman, D., & Lane, D. (1983). A nonstochastic interpretation of reported significance levels. *Journal of Business & Economic Statistics, 1*(4), 292-298.  
 * Still, A. W., & White, A. P. (1981). The approximate randomization rest as an alternative to the F test in analysis of variance. *British Journal of Mathematical and Statistical Psychology, 34*(2), 243-252.
-
-**An initial paper on using the permutations of residuals method and *F*max method with ERP data**
+* Welch, W. J. (1990). Construction of permutation tests. *Journal of the American Statistical Association, 85*(411), 693-698.
 * Wheldon, M. C., Anderson, M. J., & Johnson, B. W. (2007). Identifying treatment effects in multi-channel measurements in electroencephalographic studies: multivariate permutation tests and multiple comparisons. *Australian & New Zealand Journal of Statistics, 49*(4), 397-413.
-
-**Permutation tests and multiple comparisons for multiple regression and factorial designs with fMRI data**
 * Winkler, A. M., Ridgway, G. R., Webster, M. A., Smith, S. M., & Nichols, T. E. (2014). Permutation inference for the general linear model. *NeuroImage, 92*, 381-397.
 
 ## Multiple comparison correction procedures
