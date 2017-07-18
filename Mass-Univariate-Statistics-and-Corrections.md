@@ -64,17 +64,17 @@ In the FMUT, this correction is implemented via the `FfdrGND` and `FfdrGRP` func
 
 # Permutation tests for factorial ANOVA
 
-Permutation tests for multiple regression and factorial ANOVA aren’t as straightforward as for simpler designs. Permutation tests for simple designs are exact tests: they maintain the Type I error rate at exactly α. For some factorial designs an exact test is not possible. In these cases, there are several methods for implementing an approximate test that has a Type I error asymptotic to α as sample size increases and/or noise decreases.
+Permutation tests for multiple regression and factorial ANOVA aren’t as straightforward as for simpler designs. Permutation tests for simple designs are exact tests: they maintain the Type I error rate at exactly α. For some factorial designs an exact test is not possible. In these cases, there are several methods for implementing an approximate test that has a Type I error rate asymptotic to α.
 
-For designs where an exact test is not possible, the FMUT uses the permutation of residuals method to conduct an approximate test. Simulation studies show that unless sample sizes are very small, this method generally maintains the Type I error rate at an acceptable level (Anderson & Ter Braak, 2003; Fields & Kuperberg, unpublished; Still & White, 1981; Winkler, Ridgway, Webster, Smith, & Nichols, 2014).
+For designs where an exact test is not possible, the FMUT uses the permutation of residuals method to conduct an approximate test. Simulation studies show that this method generally maintains the Type I error rate at an acceptable level (see [Simulation Results](./https://github.com/ericcfields/FMUT/wiki/Simulation-Results) and Anderson & Ter Braak, 2003; Still & White, 1981; Winkler, Ridgway, Webster, Smith, & Nichols, 2014).
 
 You can see which effects were calculated as exact tests in the `F_tests.exact_test` field of your `GND` or `GRP`.
 
-For background on permutation tests for multiple regression and factorial ANOVA, see [References and Further Reading](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression).
+For background on permutation tests for factorial ANOVA, see [Permutation tests for ANOVA, factorial designs, and multiple regression](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression) on the [References and Further Reading](./References-and-Further-Reading) page.
 
 ### How FMUT calculates effects in factorial designs
 
-FMUT reduces the data to the simplest design that can calculate an equivalent test ([Welch, 1990](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression)). For example, take the test of the AxB interaction in a within-subjects design where A has 3 levels and B has 2 levels. You can subtract across the levels of B within each level of A and each subject. You can then conduct a one-way ANOVA comparing these differences across the levels of A. This is equivalent to the two-way interaction: it will give the same *F*-value and *p*-value. In the case of a permutation test, reducing to a one-way design means you can conduct an exact test rather than needing an approximate method.
+FMUT reduces the data to the simplest design that can calculate an equivalent test ([Welch, 1990](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression)). For example, take the test of the AxB interaction in a within-subjects design where A has 3 levels and B has 2 levels. You can subtract across the levels of B within each level of A and each subject. You can then conduct a one-way ANOVA comparing these differences across the levels of A. For the unpermuted data this is equivalent to the two-way interaction: it will give the same *F*-value and the same parametric *p*-value. In the case of a permutation test, reducing to a one-way design means you can conduct an exact test rather than needing an approximate method.
 
 FMUT reduces data via the following steps:
 1. Average across all within-subjects factors not involved in an effect within subjects and levels of the other factors.
