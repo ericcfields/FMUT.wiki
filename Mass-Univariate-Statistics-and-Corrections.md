@@ -7,6 +7,7 @@
   * [Permutation-based cluster mass](./Mass-univariate-statistics-and-corrections#permutation-based-cluster-mass)
   * [False discovery rate (FDR)](./Mass-univariate-statistics-and-corrections#false-discovery-rate-fdr)
 * [Permutation tests for factorial ANOVA](./Mass-univariate-statistics-and-corrections#permutation-tests-for-factorial-anova)
+  * [How FMUT calculates effects in factorial designs](./Mass-univariate-statistics-and-corrections#how-fmut-calculates-effects-in-factorial-designs)
 
 # The multiple comparisons problem in ERP research
 
