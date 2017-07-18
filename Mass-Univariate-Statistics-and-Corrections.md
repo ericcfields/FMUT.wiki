@@ -74,7 +74,7 @@ For background on permutation tests for multiple regression and factorial ANOVA,
 
 ### How FMUT calculates effects in factorial designs
 
-FMUT reduces the data to the simplest design that can calculate an equivalent test. For example, take the test of the AxB interaction in a within-subjects design where A has 3 levels and B has 2 levels. You can subtract across the levels of B within each level of A and each subject. You can then conduct a one-way ANOVA comparing these differences across the levels of A. This is equivalent to the two-way interaction: it will give the same *F*-value and *p*-value. In the case of a permutation test, reducing to a one-way design means you can conduct an exact test rather than needing an approximate method.
+FMUT reduces the data to the simplest design that can calculate an equivalent test ([Welch, 1990](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression)). For example, take the test of the AxB interaction in a within-subjects design where A has 3 levels and B has 2 levels. You can subtract across the levels of B within each level of A and each subject. You can then conduct a one-way ANOVA comparing these differences across the levels of A. This is equivalent to the two-way interaction: it will give the same *F*-value and *p*-value. In the case of a permutation test, reducing to a one-way design means you can conduct an exact test rather than needing an approximate method.
 
 FMUT reduces data via the following steps:
 1. Average across all factors not involved in an effect within subjects and levels of the other factors.
