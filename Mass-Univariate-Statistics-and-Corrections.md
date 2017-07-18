@@ -77,7 +77,10 @@ For background on permutation tests for multiple regression and factorial ANOVA,
 FMUT reduces the data to the simplest design that can calculate an equivalent test ([Welch, 1990](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression)). For example, take the test of the AxB interaction in a within-subjects design where A has 3 levels and B has 2 levels. You can subtract across the levels of B within each level of A and each subject. You can then conduct a one-way ANOVA comparing these differences across the levels of A. This is equivalent to the two-way interaction: it will give the same *F*-value and *p*-value. In the case of a permutation test, reducing to a one-way design means you can conduct an exact test rather than needing an approximate method.
 
 FMUT reduces data via the following steps:
-1. Average across all factors not involved in an effect within subjects and levels of the other factors.
+1. Average across all within-subjects factors not involved in an effect within subjects and levels of the other factors.
 2. For interaction effects, iteratively subtract across any factors with 2 levels within subjects and levels of the other factors.
 
-For effects where this approach allows for reduction to a one-way design, an exact test is achieved. Otherwise, the permutation of residual method is used on the reduced data.
+The permutation test is then calculated as follows:
+* For effects where this approach allows for reduction to a one-way design, a one-way permutation ANOVA is conducted which gives an exact test. 
+* For effects in the presence of a between-subjects effect that is not involved in the effect being tested, the method of restricted permutation is used ([Anderson & ter Braak, 2003](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression)). That is, permutations occur only within subjects so that the between-subjects effect is held constant. Note, however, that this does not hold interactions with the between-subjects factor constant, and thus does not guarantee an exact test if such an interaction is present.
+* For interaction effects that cannot be reduced to a one-way design, the method of permutation of residuals is used ([Anderson & ter Braak, 2003](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression)).
