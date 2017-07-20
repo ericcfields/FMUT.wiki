@@ -6,11 +6,11 @@ Of course, the decisions you make about how to process your data are important n
 
 A higher sampling rate means more data points and thus a potentially larger multiple comparisons problem. How this affects mass univariate analysis depends on which correction you use.
 
-The cluster mass approach and FDR approach will probably not be significantly affected by a higher sampling rate. FDR correction depends on the proportion of significant effects (i.e., significant electrodes/time points divided by total electrodes/time points). This isn't likely to change much with sampling rate. The sampling rate probably will also not significantly affect the cluster mass test: if two adjacent time points at a sampling rate of 250 Hz are in a cluster, the time point between them at 500 Hz will probably also be included. Clusters will be larger, but the rankings aren't likely to change.
+The cluster mass approach and FDR approach will probably not be significantly affected by a higher sampling rate. FDR correction depends on the proportion of significant effects (i.e., significant electrodes/time points divided by total electrodes/time points). This isn't likely to change much with sampling rate. The sampling rate probably will also not significantly affect the cluster mass test: if two adjacent time points at a sampling rate of 250 Hz are in a cluster, the time point between them at 500 Hz will probably also be included. Clusters will be larger, but the rankings probably won't change much
 
 The *F*max approach *is* affected by sampling rate. The maximum *F* for each permutation will grow with increasing sampling rate, therefore decreasing power. If you plan to use the *F*max approach, you should downsample your data. Something around 100 Hz will provide enough temporal resolution in most cases. 
 
-Note that this has nothing to do with the sampling rate when you collect data. You can downsample from the original sampling rate either in your data processing software or with the MUT function `decimateGND`.
+Note that this is not about the sampling rate during data collection. You can downsample from the original sampling rate either in your data processing software or with the MUT function `decimateGND`.
 
 Whatever approach you use, a lower sampling rate will mean your anlayses will run faster. For complex designs with a large number of permutations, downsampling may be worth it even if you are using the cluster mass or FDR tests.
 
