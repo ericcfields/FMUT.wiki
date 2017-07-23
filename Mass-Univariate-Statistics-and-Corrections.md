@@ -37,7 +37,7 @@ This correction uses a permutation approach to estimate the null distribution fo
 
 This provides strong family-wise error control: the maximum probability that you will commit a Type I error at even one electrode/time point is α. This means you can have confidence in each significant electrode/time point. The downside is that this test is relatively stringent: it will usually significantly underestimate the true spatial and temporal extent of an effect.
 
-In terms of detecting whether an effect exists at all (as opposed to accurately assessing its extent), the *F*max approach will generally have less power than the cluster mass and FDR approaches for (spatially and temporally) widely disributed effects, but may have greater power for focal effects (see [Simulation Results](./Simulation-Results) and [Groppe et al., 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)).
+In terms of detecting whether an effect exists at all (as opposed to accurately assessing its extent), the *F*max approach will generally have less power than the cluster mass approach for (spatially and temporally) widely distributed effects, but will have greater power for focal effects (see [Simulation Results](./Simulation-Results) and [Groppe et al., 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)).
 
 In the FMUT, this correction is implemented via the `FmaxGND` and `FmaxGRP` functions.
 
@@ -47,7 +47,7 @@ This correction is based on testing clusters for significance, rather than indiv
 
 This provides weak family-wise error control: if no significant effects are present, the probability of a a significant cluster is α. However, significance applies only to a cluster as a whole: you cannot reject the null at individual electrodes/time points within a cluster with a specified probability of error or level of confidence.
 
-The cluster mass approach may have the best power of the three correction described here for effects that are relatively broadly distributed across the scalp and time (see [Simulation Results](./Simulation-Results)). However, it may have low power for focal effects ([Groppe et al., 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)).
+The cluster mass approach has the best power of the three correction described here for effects that are relatively broadly distributed across the scalp and time (see [Simulation Results](./Simulation-Results)). However, it can have poor power for focal effects ([Groppe et al., 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)).
 
 In the FMUT, this correction is implemented via the `FclustGND` and `FclustGRP` functions.
 
@@ -58,7 +58,7 @@ Traditional multiple comparisons corrections are based around the idea of contro
 
 Like the cluster mass approach, this is weak control of the family-wise error rate. If the null is true at *all* electrodes/time points tested, there is only a 5% chance of a Type I error. However, if significant effects are present, you cannot assume that all significant electrodes/time points reflect a true difference. In practice, this is often fine. For example, in the case described in the previous paragraph, you may conclude that an N400 effect is present, and the fact that 5% of the time points you rejected were actually false positives has very little bearing on this interpretation.
 
-Less simulation work has been done on the FDR approach with ERP data compared to the two permutation approaches above, but the work that has been done suggests it may have less power than the cluster mass approach for broadly distributed effects and less power than the *F*max approach for focal effects, but may offer better flexibility across these two types of effects (see [Groppe et al., 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)).
+Less simulation work has been done on the FDR approach with ERP data compared to the two permutation approaches above, but the work that has been done suggests it may have less power than the cluster mass approach for broadly distributed effects and less power than the *F*max approach for focal effects (see [Groppe et al., 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)).
 
 In the FMUT, this correction is implemented via the `FfdrGND` and `FfdrGRP` functions.
 
