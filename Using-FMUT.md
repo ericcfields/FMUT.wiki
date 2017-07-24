@@ -156,7 +156,7 @@ The results of every FMUT test you run is stored in the `F_tests` field of your 
 * **desired_alphaORq:** The user specified family-wise alpha or false discovery rate
 * **estimated_alpha:** For permutation-based tests, the estimated actual alpha. For approximate tests, no estimated alpha is given
 * **seed_state:** The state of the random number generator at the beginning of the test. This allows for exact reproduction of permutation-based tests
-* **exact_test:** For permutation-based tests, a 1 indicates and exact tests and a 0 indicates an approximate test for each effect
+* **exact_test:** For permutation-based tests, a 1 indicates an exact test and a 0 indicates an approximate test for each effect
 * **null_test:** An electrode x time point array with 1 for locations where the null was rejected and 0 for locations where it was not for each effect
 * **adj_pval:** An electrode x time point array of multiple comparison corrected *p*-values for each effect
 * **F_obs:** An electrode x time point array of *F*-observed
