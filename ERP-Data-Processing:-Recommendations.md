@@ -1,6 +1,6 @@
 How you process your data prior to analysis will affect the power of your mass univariate analyses. In the case of [approximate permutation tests](./Mass-univariate-statistics-and-corrections#permutation-tests-for-factorial-anova), it will also effect the Type I error rate (since noisier data will have a higher Type I error rate).
 
-Of course, the decisions you make about how to process your data are important no matter how you analyze your data. Here I mention only two such decisions, because they have particular importance for mass univariate analyses.
+Of course, the decisions you make about how to process your data are important no matter how you analyze your data. Here I mention only two such decisions, because they have particular importance for mass univariate analyses. For more general advice, I recommend Steve Luck's *An Introduction to the Event-Related Potential Technique*.
 
 ### Sampling rate
 
