@@ -4,9 +4,7 @@ Here I present some initial simulation results on the Type I error rate and powe
 
 These simulations were carried out by randomly selecting from a large set of real EEG noise trials (i.e., EEG epochs with the average subtracted; see [Groppe, Urbach, & Kutas, 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)). For simulations of power, real ERP effects from studies collected in our lab were added to the ERPs formed from randomly selected noise trials. 
 
-Note that power simulations were performed for two large and widely distributed effects (the N400 and P300). Performance of these methods may be different for short-lived and spatially focus effects (see simulations in [Groppe, Urbach, & Kutas, 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)).
-
-First, simulations show that when spatial and temporal assumptions are matched, the permutation-based mass univariate approach has similar or better power than the traditional mean time window and spatial ROI approach. When assumptions are relaxed, the permutation approaches—in particular the cluster mass approach—show only modest decreases in power.
+First, simulations show that when spatial and temporal assumptions are matched, the permutation-based mass univariate approach has similar or better power than the traditional mean time window and spatial ROI approach. When assumptions are relaxed, the permutation approaches show only modest decreases in power. For widely distributed effects, the cluster mass test shows the best power properties, while the *F*max test has the best power for focal effects.
 
 Effect | Time Window | Electrodes | cluster mass 0.05 power | cluster mass 0.01 power | Fmax power | BH power | BY power | BKY Power | mean amplitude parametric power | cluster 0.05 temporal extent | cluster 0.01 temporal extent | Fmax temporal extent | BH temporal extent | BY temporal extent | BKY temporal extent
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
