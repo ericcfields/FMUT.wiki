@@ -18,7 +18,7 @@ For further discussion, see the [Mass Univariate Toolbox documentation](./http:/
 
 ### High frequency noise and filtering
 
-Because individual time points are examined, mass univariate analyses are particularly affect by high frequency noise.
+Because individual time points are examined, mass univariate analyses are more affected by high frequency noise than mean amplitude analyses.
 
 If you plan to use mass univariate analyses, you should attempt to minimize high frequency noise as much as possible (e.g., use jittered presentation of stimuli, eliminate sources of electrical noise).
 
