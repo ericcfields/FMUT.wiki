@@ -47,7 +47,7 @@ This correction is based on testing clusters for significance, rather than indiv
 
 This provides weak family-wise error control: if no significant effects are present, the probability of a a significant cluster is α. However, significance applies only to a cluster as a whole: you cannot reject the null at individual electrodes/time points within a cluster with a specified probability of error or level of confidence.
 
-The cluster mass approach has the best power of the three correction described here for effects that are relatively broadly distributed across the scalp and time (see [Simulation Results](./Simulation-Results)). However, it can have poor power for focal effects ([Groppe et al., 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)).
+The cluster mass approach has the best power of the three correction described here for effects that are relatively broadly distributed across the scalp and time; however, it can have poor power for focal effects (see [Simulation Results](./Simulation-Results) and [Groppe et al., 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)).
 
 In the FMUT, this correction is implemented via the `FclustGND` and `FclustGRP` functions.
 
@@ -58,7 +58,7 @@ Traditional multiple comparisons corrections are based around the idea of contro
 
 Like the cluster mass approach, this is weak control of the family-wise error rate. If the null is true at *all* electrodes/time points tested, there is only a 5% chance of a Type I error. However, if significant effects are present, you cannot assume that all significant electrodes/time points reflect a true difference. In practice, this is often fine. For example, in the case described in the previous paragraph, you may conclude that an N400 effect is present, and the fact that 5% of the time points you rejected were actually false positives has very little bearing on this interpretation.
 
-Less simulation work has been done on the FDR approach with ERP data compared to the two permutation approaches above, but the work that has been done suggests it may have less power than the cluster mass approach for broadly distributed effects and less power than the *F*max approach for focal effects (see [Groppe et al., 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)).
+Simulation work suggests the FDR approach has less power than the cluster mass approach for broadly distributed effects and less power than the *F*max approach for focal effects (see [Simulation Results](./Simulation-Results) and [Groppe et al., 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)).
 
 In the FMUT, this correction is implemented via the `FfdrGND` and `FfdrGRP` functions.
 
@@ -77,10 +77,10 @@ For background on permutation tests for factorial ANOVA, see [Permutation tests 
 FMUT reduces the data to the simplest design that can calculate an equivalent test ([Welch, 1990](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression)). For example, take the test of the AxB interaction in a within-subjects design where A has 3 levels and B has 2 levels. You can subtract across the levels of B within each level of A and each subject. You can then conduct a one-way ANOVA comparing these differences across the levels of A. For the unpermuted data this is equivalent to the two-way interaction: it will give the same *F*-value and the same parametric *p*-value. In the case of a permutation test, reducing to a one-way design means you can conduct an exact test rather than needing an approximate method.
 
 FMUT reduces data via the following steps:
-1. Average across all within-subjects factors not involved in an effect within subjects and levels of the other factors.
-2. For interaction effects, iteratively subtract across any factors with 2 levels within subjects and levels of the other factors.
+1. Average (within subjects and levels of the other factors) across all within-subjects factors not involved in an effect.
+2. For interaction effects, iteratively subtract (within subjects and levels of the other factors) across any factors with 2 levels.
 
 The permutation test is then calculated as follows:
 * For effects where this approach allows for reduction to a one-way design, a one-way permutation ANOVA is conducted which gives an exact test. 
-* For effects in the presence of a between-subjects effect that is not involved in the effect being tested, the method of restricted permutation is used ([Anderson & ter Braak, 2003](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression)). That is, permutations occur only within subjects so that the between-subjects effect is held constant. Note, however, that this does not hold interactions with the between-subjects factor constant, and thus does not guarantee an exact test if such an interaction is present.
+* For effects in the presence of a between-subjects effect that is not involved in the effect being tested (e.g., fully within-subject main effects and interaction in the context of a design that also contains a between subjects factor), the method of restricted permutation is used ([Anderson & ter Braak, 2003](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression)). That is, permutations occur only within subjects so that the between-subjects effect is held constant. Note, however, that this does not hold interactions with the between-subjects factor constant, and thus does not guarantee an exact test of lower-order effects if such an interaction is present.
 * For interaction effects that cannot be reduced to a one-way design, the method of permutation of residuals is used ([Anderson & ter Braak, 2003](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression)).
