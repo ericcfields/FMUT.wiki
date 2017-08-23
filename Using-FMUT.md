@@ -16,6 +16,7 @@
   * [Command window output and ploting](./Using-FMUT#command-window-output-and-plotting)
   * [Output to spreadsheet](./Using-FMUT#output-to-spreadsheet) 
 * [Pairwise follow-ups](./https://github.com/ericcfields/FMUT/wiki/Using-FMUT#pairwise-follow-ups)
+  * [Following up main effects in factorial designs](./Using-FMUT#following-up-main-effects-in-factorial-designs)
   * [*t*-tests vs. *F*-tests](./Using-FMUT#t-tests-versus-f-tests)
   * [Multiple comparisons correction for pairwise follow-up tests](./Using-FMUT#multiple-comparisons-correction-for-pairwise-follow-up-tests)
 
@@ -201,11 +202,41 @@ One issue with this solution is that the code that applies formatting to spreads
 
 ## Pairwise follow-ups
 
+### Following up main effects in factorial designs
+
+Consider that you obtain a main effect of Frequency in the factorial design described above. Since Frequency has three levels, you may want to conduct follow-up tests to determine which conditions differ. To do so, you will need to create a bin representing each Frequency condition, collapsed across the two Priming conditions. You can do this via the MUT function `bin_mean`. For, example (using the bin structure described above):
+
+```matlab
+GND = bin_mean(GND, 1, 4, 'Low Frequency');
+GND = bin_mean(GND, 2, 5, 'Medium Frequency');
+GND = bin_mean(GND, 3, 6, 'High Frequency');
+```
+
+The `bin_mean` function will add bins sequentially. So if your original GND had 6 bins, the new bins you just created will be bins 7 through 9. Now you can run pair-wise contrasts to follow-up your main effect:
+
+```matlab
+%Low Frequency vs Medium Frequency
+GND = FclustGND(GND, 'bins', [7, 8], ...  
+                'factor_names', 'Frequency', ...  
+                'factor_levels', 2);
+
+%Low Frequency vs High Frequency
+GND = FclustGND(GND, 'bins', [7, 9], ...  
+                'factor_names', 'Frequency', ...  
+                'factor_levels', 2);
+
+%Medium Frequency vs HighFrequency
+GND = FclustGND(GND, 'bins', [8, 9], ...  
+                'factor_names', 'Frequency', ...  
+                'factor_levels', 2);
+
+```
+
 ### *t*-tests versus *F*-tests
 
-Let’s say you are comparing the ERPs elicited by neutral, positive, and negative words. You would likely first conduct an ANOVA examining the main effect of emotion. If this effect is significant, you may want to conduct pairwise follow-up tests to examine which conditions differ. For example, it may be that positive and negative words both elicit a larger late positive effect than neutral, but they don’t differ from each other.
+Above I conducted pair-wsie follow-ups as F-tests rather than t-tests. Here I explain why.
 
-Putting aside the question of multiple comparisons across pairwise tests (see below), you would traditionally conduct these pairwise comparisons as *t*-tests. However, you could just as well conduct them as ANOVA. The answer would be the same. For the equivalent ANOVA and *t*-test, *F* = *t*<sup>2</sup> and the *p*-values are identical.
+Traditionally, you would conduct pair-wise contrasts as *t*-tests. However, you could just as well conduct them as ANOVA. The answer would be the same. For the equivalent ANOVA and *t*-test, *F* = *t*<sup>2</sup> and the *p*-values are identical.
 
 This also holds true for the *t*max/*F*max and FDR approaches. You can conduct pairwise tests using `tmaxGND` or `Fmax GND` and you should get the same answer. Similarly, `tfdrGND` and `FfdrGND` should give you the same answer.
 
@@ -235,4 +266,3 @@ The FMUT does not currently include functionality for applying such multiple com
 However, some common corrections can be applied to directly to *p*-values (e.g., Bonferroni or Dunn-Šidák) and thus are easy for researchers to apply themselves to results from FMUT functions. 
 
 For detailed discussion of follow-up tests and multiple comparisons, see [Kirk (2013), Ch. 5](./References-and-Further-Reading#general-background-on-anova-and-related-issues).
-
