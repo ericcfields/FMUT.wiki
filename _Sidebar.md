@@ -4,6 +4,7 @@
 * [**ERP Data Processing: Recommendations**](./ERP-Data-Processing:-Recommendations)
 * [**FMUT Installation**](./FMUT-Installation)
 * [**Using FMUT**](./Using-FMUT)
+* [**Example Scripts**](./Example-Scripts)
 * [**Simulation Results**](./Simulation-Results)
 * [**List of Functions**](./List-of-Functions)
 * [**References and Further Reading**](./References-and-Further-Reading)
