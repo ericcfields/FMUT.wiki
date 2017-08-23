@@ -143,7 +143,7 @@ The results of every FMUT test you run is stored in the `F_tests` field of your 
 
 * **bins:** Bin numbers in the `GND` or `GRP` variable used in the test
 * **use_groups:** For designs with a between-subjects factor, the names of the groups used. These names match those found in `GRP.group_desc`
-* **group_n:** For designs with a between-subjects factor, the number of subjects in each group
+* **group_n:** The number of subjects in each group
 * **factors:** The names of all the factors in the ANOVA design
 * **factor_levels:** The number of levels of each factor in the ANOVA design
 * **time_wind:** The time window(s) tested
