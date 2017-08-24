@@ -58,6 +58,9 @@ gui_erp(GND, 'exclude_chans', {'centroparietal_cluster'})
 [ALLEEG, EEG, CURRENTSET, ALLCOM] = eeglab;
 close all;
 
+%Load GND file
+load('filepath/FreqPrime.GND', '-mat');
+
 %Define some variables
 n_perm = 1e4;
 time_wind = [250 550];
