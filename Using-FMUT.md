@@ -100,6 +100,8 @@ GND = FmaxGND(GND, ...
               'alpha', 0.05);
 ```
 
+For further examples, see [Example Scripts](./Example-Scripts).
+
 You can see the list of options for each function with a brief description by calling the function documentation at the MATLAB command line. For example:
 ```matlab
 >>help FmaxGND
