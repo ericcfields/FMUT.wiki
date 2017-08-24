@@ -1,4 +1,4 @@
-For more information and a full list of features for each function type, you can call the function documentation from the MATLAB command line. For example: 
+For more information and a full list of features for each function, you can call the function documentation from the MATLAB command line. For example: 
 ```matlab
 >> help FmaxGND
 ```
