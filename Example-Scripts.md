@@ -1,3 +1,11 @@
+## Contents
+* [Full within-subjects designs](./Example-Scripts#fully-within-subjects-designs)
+  * [Making the GND struct](./Example-Scripts#making-the-gnd-struct)
+  * [Mass univariate analysis](./Example-Scripts#running-a-mass-univariate-analysis)
+* [Designs with a between-subjects factor](./Example-Scripts#designs-with-a-between-subjects-factor)
+  * [Making the GRP struct](./Example-Scripts#making-the-grp)
+  * [Mass univariate analysis](./Example-Scripts#mass-univariate-analysis)
+
 # Fully within-subjects designs
 
 Below are sample scripts for fully mass univariate analyses for a within-subjects design. These scripts assume that you have processed your data in EEGLAB and ERPLAB and have ERPLAB .erp files with the averaged ERP for each subject.
@@ -49,7 +57,7 @@ GND = decimateGND(GND, 4, 'boxcar', [-200 -1], 'yes', 0);
 gui_erp(GND, 'exclude_chans', {'centroparietal_cluster'})
 ```
 
-## Running a mass univariate analysis
+## Mass univariate analysis
 
 ```matlab
 %% Set-up
@@ -143,7 +151,7 @@ GND = FclustGND(GND, 'bins', [3, 6], ...
 
 Below are example scripts for a mass univariate analysis of a design with a between subjects factor. The within-subjects component of the design is the Frequency X Priming paradigms described above. In this section, we are further concerned with the effects of age in this paradigm, and data has been collected from both young adults and older adults.
 
-## Making the GRP
+## Making the GRP struct
 
 Analyses with a between-subjects factor use the GRP struct. The GRP struct is created by first creating a GND for each group, and then combining them.
 
