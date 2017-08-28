@@ -240,7 +240,7 @@ Above I conducted pair-wsie follow-ups as *F*-tests rather than *t*-tests. Here 
 
 Traditionally, you would conduct pair-wise contrasts as *t*-tests. However, you could just as well conduct them as ANOVA. The answer would be the same. For the equivalent ANOVA and *t*-test, *F* = *t*<sup>2</sup> and the *p*-values are identical.
 
-This also holds true for the *t*max/*F*max and FDR approaches. You can conduct pairwise tests using `tmaxGND` or `Fmax GND` and you should get the same answer. Similarly, `tfdrGND` and `FfdrGND` should give you the same answer.
+This also holds true for the *t*max/*F*max and FDR approaches. You can conduct pairwise tests using `tmaxGND` or `FmaxGND` and you should get the same answer (with slight differences due to random permutations). Similarly, `tfdrGND` and `FfdrGND` should give you the same answer.
 
 **However, for cluster mass tests, *t*-tests and *F*-tests are not equivalent.** There are two reasons for this.
 
