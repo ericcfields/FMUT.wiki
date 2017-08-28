@@ -253,7 +253,7 @@ Cluster | *t*-scores | *F*-scores | *t* cluster mass | *F* cluster mass
 A | 1, 3, 5 | 1, 9, 25 | 9 | 35
 B | 1, 1, 6 | 1, 1, 36 | 8 | 38
 
-Cluster A has a larger cluster mass statistic when *t*-scores are used, but cluster B is larger when *F*-scores are used. This is because larger values contribute more to the cluster mass statistic when they are squared. The larger peak value in cluster B leads it to over-take cluster A when the squared *F*-values are used. Thus *F*-based cluster mass statistics are move heavily influence by large values. Given the nature of ERPs, this means they are generally more biased toward the peak of the effect.
+Cluster A has a larger cluster mass statistic when *t*-scores are used, but cluster B is larger when *F*-scores are used. This is because larger values contribute more to the cluster mass statistic when they are squared. The larger peak value in cluster B leads it to over-take cluster A when the squared *F*-values are used. Thus *F*-based cluster mass statistics are move heavily influenced by large values. Given the nature of ERPs, this means they are generally more biased toward the peak of the effect.
 
 Which approach is preferable will likely depend on the nature of the effect you are trying to detect. (Both will have the same Type I error rate, but the *F*-test approach may have greater power for effects with a larger peak. How big the difference is in practice is not clear.) For present purposes, the point is that `clustGND` and `FclustGND` will not give identical answers for the same pairwise comparison.
 
