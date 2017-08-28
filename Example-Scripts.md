@@ -8,7 +8,7 @@
 
 # Fully within-subjects designs
 
-Below are sample scripts for fully mass univariate analyses for a within-subjects design. These scripts assume that you have processed your data in EEGLAB and ERPLAB and have ERPLAB .erp files with the averaged ERP for each subject.
+Below are sample scripts for a full mass univariate analyses for a within-subjects design. These scripts assume that you have processed your data in EEGLAB and ERPLAB and have ERPLAB .erp files with the averaged ERP for each subject.
 
 The design used in these examples is as follows: You are interested in the effects of semantic priming and corpus frequency on the ERPs elicited by words. Your study uses a 3 (Frequency: low, medium, high) X 2 (Priming: primed, unprimed) design and you want to conduct an ANOVA that will test the two main effects as well as the two-way interaction. 
 
