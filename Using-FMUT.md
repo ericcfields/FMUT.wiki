@@ -236,7 +236,7 @@ GND = FclustGND(GND, 'bins', [8, 9], ...
 
 ### *t*-tests versus *F*-tests
 
-Above I conducted pair-wsie follow-ups as F-tests rather than t-tests. Here I explain why.
+Above I conducted pair-wsie follow-ups as *F*-tests rather than *t*-tests. Here I explain why.
 
 Traditionally, you would conduct pair-wise contrasts as *t*-tests. However, you could just as well conduct them as ANOVA. The answer would be the same. For the equivalent ANOVA and *t*-test, *F* = *t*<sup>2</sup> and the *p*-values are identical.
 
