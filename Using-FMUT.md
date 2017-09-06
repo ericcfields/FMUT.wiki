@@ -28,6 +28,8 @@ Instructions for creating a GND and the meaning of the various fields in the GND
 
 A GRP struct gathers the data from multiple groups, each with their own GND and is created via the `GNDs2GRP` function. More information is available in the [MUT documentation](http://www.openwetware.org/wiki/Mass_Univariate_ERP_Toolbox:_between-subject_t-tests#Creating_a_GRP_variable_from_two_GND_variables).
 
+See also [Example Scripts](./Example-Scripts).
+
 # Performing statistical tests
 
 The FMUT implements one-way and factorial within-subjects, between-subjects, and split plot ANOVAs. *F*max, cluster mass, and several false discovery rate (FDR) corrections are supported (see [Mass Univariate Statistics and Corrections](./Mass-Univariate-Statistics-and-Corrections)).
