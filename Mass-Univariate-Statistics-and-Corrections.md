@@ -35,7 +35,7 @@ The FMUT implements three main corrections. These are described briefly here, bu
 
 This correction uses a permutation approach to estimate the null distribution for *F*max--that is, the expected distribution of the largest *F*-value across the time points and electrodes of interest if the null hypothesis were true. Observed *F*-values exceeding the 1 - α percentile of the distribution are considered significant. 
 
-This provides strong family-wise error control: the maximum probability that you will commit a Type I error at even one electrode/time point is α. This means you can have confidence in each significant electrode/time point. The downside is that this test is relatively stringent: it will usually significantly underestimate the true spatial and temporal extent of an effect.
+This provides strong family-wise error control: the maximum probability that you will commit a Type I error at even one electrode/time point is α. This means you can have confidence in each significant electrode/time point. The downside is that this test is relatively stringent: it will significantly underestimate the true spatial and temporal extent of an effect.
 
 In terms of detecting whether an effect exists at all (as opposed to accurately assessing its extent), the *F*max approach will generally have less power than the cluster mass approach for (spatially and temporally) widely distributed effects, but will have greater power for focal effects (see [Simulation Results](./Simulation-Results) and [Groppe et al., 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)).
 
