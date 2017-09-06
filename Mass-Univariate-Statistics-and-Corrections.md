@@ -11,7 +11,7 @@
 
 # The multiple comparisons problem in ERP research
 
-When time windows or spatial ROIs for analysis are chosen on the basis of the observed data, this introduces an implicit multiple comparisons problem. It is as if the researchers performed a significance test at every possible time window and then chose only the most significant test to report. Obviously this significantly inflates the Type I error rate (see [Luck & Gaspelin, 2017](./References-and-Further-Reading#the-issue-of-multiple-comparisons-and-biased-statistics-in-erp-analysis)).
+When time windows or spatial ROIs for analysis are chosen on the basis of where effects are observed in the data, this introduces an implicit multiple comparisons problem. It is as if the researchers performed a significance test at every possible time window and then chose only the most significant test to report. Obviously this significantly inflates the Type I error rate (see [Luck & Gaspelin, 2017](./References-and-Further-Reading#the-issue-of-multiple-comparisons-and-biased-statistics-in-erp-analysis)).
 
 On the other hand, by choosing time windows exclusively a priori, we will have low power to detect effects that aren't exactly where we expected, and we will not be able to detect effects wholly outside our a priori time windows at all. Contrary to common wisdom, low power doesn't just mean we are unable to detect effects, it also increases the false discovery rate and lowers confidence in effects we do find ([Ioannidis, 2005; Colquhoun, 2014, Button et al. 2013](./References-and-Further-Reading#power-multiple-comparisons-researcher-degrees-of-freedom-and-replicability)).
 
