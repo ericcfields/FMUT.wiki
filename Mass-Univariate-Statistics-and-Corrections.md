@@ -47,7 +47,7 @@ This correction is based on testing clusters for significance, rather than indiv
 
 This provides weak family-wise error control: if no significant effects are present, the probability of a a significant cluster is α. However, significance applies only to a cluster as a whole: you cannot reject the null at individual electrodes/time points within a cluster with a specified probability of error or level of confidence.
 
-The cluster mass approach has the best power of the three correction described here for effects that are relatively broadly distributed across the scalp and time; however, it can have poor power for focal effects (see [Simulation Results](./Simulation-Results) and [Groppe et al., 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)).
+The cluster mass approach has the best power of the three corrections described here for effects that are relatively broadly distributed across the scalp and time; however, it can have poor power for focal effects (see [Simulation Results](./Simulation-Results) and [Groppe et al., 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)).
 
 In the FMUT, this correction is implemented via the `FclustGND` and `FclustGRP` functions.
 
