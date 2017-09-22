@@ -3,7 +3,7 @@
   * [Making the GND struct](./Example-Scripts#making-the-gnd-struct)
   * [Mass univariate analysis](./Example-Scripts#running-a-mass-univariate-analysis)
 * [Designs with a between-subjects factor](./Example-Scripts#designs-with-a-between-subjects-factor)
-  * [Making the GRP struct](./Example-Scripts#making-the-grp)
+  * [Making the GRP struct](./Example-Scripts#making-the-grp-struct)
   * [Mass univariate analysis](./Example-Scripts#mass-univariate-analysis)
 
 # Fully within-subjects designs
