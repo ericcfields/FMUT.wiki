@@ -29,9 +29,9 @@ Function | Description
 `Ftest2xls` | Output *F*-test results to Excel. Called by all *F*-test functions when the ‘output_file’ option is used.
 `get_effects` | Sub-function that figures out all the effects (i.e., interactions and main effects) in a model and their labels based on the factor names.
 `get_int_res` | Calculate interaction residuals for approximate tests of interaction effects.
-`perm_crANOVA` | Calculate permutation one-way between-subjects ANOVA (F-observed and empirical F-distribution).
-`perm_rbANOVA` | Calculate permutation within-subjects ANOVA (F-observed and empirical F-distribution).
-`perm_spANOVA` | Calculate permutation split plot (both within and between subjects factors) ANOVA (F-observed and empirical F-distribution). 
+`perm_crANOVA` | Calculate permutation one-way between-subjects ANOVA (*F*-observed and empirical *F*-distribution).
+`perm_rbANOVA` | Calculate permutation within-subjects ANOVA (*F&-observed and empirical *F*-distribution).
+`perm_spANOVA` | Calculate permutation split plot (both within and between subjects factors) ANOVA (*F*-observed and empirical *F*-distribution). 
 `py_addpath` | General purpose function for updating the Python import path from MATLAB.
 `reduce_data` | Reduce data to simplest design that can be used to calculate an equivalent *F*-test.
 `report_results` | Report *F*-test results at the MATLAB command window.
@@ -52,6 +52,3 @@ Name | Description
 ------------ | ------------
 Apache POI library | Java API for Microsoft Office documents. Called by xlrwite. See [here](https://poi.apache.org/).
 `xlwrite` | Function for writing to spreadsheets on non-Winows systems. See [here](https://www.mathworks.com/matlabcentral/fileexchange/38591-xlwrite--generate-xls-x--files-without-excel-on-mac-linux-win).
-
-
-
