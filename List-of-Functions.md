@@ -29,11 +29,11 @@ Function | Description
 `Ftest2xls` | Output *F*-test results to Excel. Called by all *F*-test functions when the ‘output_file’ option is used.
 `get_effects` | Sub-function that figures out all the effects (i.e., interactions and main effects) in a model and their labels based on the factor names.
 `get_int_res` | Calculate interaction residuals for approximate tests of interaction effects.
-`perm_crANOVA` | Calculate one-way between-subjects ANOVA (F-observed and empirical F-distribution).
+`perm_crANOVA` | Calculate permutation one-way between-subjects ANOVA (F-observed and empirical F-distribution).
 `perm_rbANOVA` | Calculate permutation within-subjects ANOVA (F-observed and empirical F-distribution).
 `perm_spANOVA` | Calculate permutation split plot (both within and between subjects factors) ANOVA (F-observed and empirical F-distribution). 
 `py_addpath` | General purpose function for updating the Python import path from MATLAB.
-`reduce_data` | Reduce data to simplest design that can be used to calculate an equivalent test.
+`reduce_data` | Reduce data to simplest design that can be used to calculate an equivalent *F*-test.
 `report_results` | Report *F*-test results at the MATLAB command window.
 `ttest2xls` | Outputs *t*-test results (e.g., from `tmaxGND` or `clustGND`) to a spreadsheet in the style of FMUT functions.
 
