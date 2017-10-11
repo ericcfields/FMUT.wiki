@@ -65,7 +65,7 @@ GND = FclustGND(GND, 'bins', 1:6, ...
                 'factor_levels', [3, 2]);
 ```
 
-`'bins', 1:6` specifies that bins 1 through 6 contain the six conditions of the 3 x 2 design. (In MATLAB `1:6` is short hand for the array `[1, 2, 3, 4, 5, 6]`. If you have non-consecutive bins, or need to re-order your bins, you can specify them via the full array notation.)  
+`'bins', 1:6` specifies that bins 1 through 6 contain the six conditions of the 3 x 2 design. In MATLAB `1:6` is short hand for the array `[1, 2, 3, 4, 5, 6]`. If you have non-consecutive bins, or need to re-order your bins, you can specify them via the full array notation.  
   
 For the `'factor_names'` and `'factor_levels'` inputs, the factors are listed in fastest to slowest moving order within the bins specified.
 
