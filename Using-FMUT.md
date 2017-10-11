@@ -176,7 +176,7 @@ By default, a summary of the test and results will be output at the MATLAB comma
 
 If you would like to generate a report of a previously run test, you can use the `report_results` function.
 
-By default, a raster a plot summarizing the results for each effect will be generated when you run a test. If you do not want to see a raster plot, you can use the `'plot_raster'` function (see above). 
+By default, a raster a plot summarizing the results for each effect will be generated when you run a test. If you do not want to see a raster plot, you can use the `'plot_raster'` input (see above). 
 
 If you would like to generate a raster plot for a previously run test, you can use the `F_sig_raster` function. This function also has a number of options. For example, you can specif the scaling of the plot if you want to make plots across multiple effects with the same scale. For more information see: 
 ```matlab
