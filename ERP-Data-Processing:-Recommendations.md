@@ -12,7 +12,7 @@ The *F*max approach *is* affected by sampling rate. The maximum *F* for each per
 
 Note that this is not about the sampling rate during data collection. You can downsample from the original sampling rate either in your data processing software or with the MUT function `decimateGND`.
 
-Whatever approach you use, a lower sampling rate will mean your anlayses will run faster. For complex designs with a large number of permutations, downsampling may be worth it even if you are using the cluster mass or FDR tests.
+Whatever approach you use, a lower sampling rate will mean your analyses will run faster and the output will be easier to view and work with. Given that you don't need more than 100 Hz or so of precision in most cases, downsampling may be worth it no matter which correction you use, especially for complex designs with a large number of permutations.
 
 For further discussion, see the [Mass Univariate Toolbox documentation](./http://www.openwetware.org/wiki/Mass_Univariate_ERP_Toolbox:_general_advice#1._What_should_I_do_first.3F), [Groppe et al. (2011a), and Luck (2014)](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data).
 
