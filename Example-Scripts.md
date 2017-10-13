@@ -187,7 +187,7 @@ GND_Y = bin_mean(GND_Y, 3, 6, 'High Frequency'); %bin 9
 GND_Y = decimateGND(GND_Y, 4, 'boxcar', [-200 -1], 'yes', 0);
 
 % Visually examine data
-gui_erp(GND_Y, 'exclude_chans', {'centroparietal_cluster'})
+gui_erp(GND_Y)
 
 
 %% Make older adults GND
@@ -217,7 +217,7 @@ GND_O = bin_mean(GND_O, 3, 6, 'High Frequency'); %bin 9
 GND_O = decimateGND(GND_O, 4, 'boxcar', [-200 -1], 'yes', 0);
 
 % Visually examine data
-gui_erp(GND_O, 'exclude_chans', {'centroparietal_cluster'})
+gui_erp(GND_O)
 
 %% Make GRP
 
