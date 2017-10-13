@@ -64,7 +64,7 @@ GND = FclustGND(GND, 'bins', 1:6, ...
                 'factor_names', {'Frequency', 'Priming'}, ...  
                 'factor_levels', [3, 2]);
 ```
-The first argument to the function is the GND variable containing your data ([see above](./Using-FMUT#the-gnd-and-grp-structures). The output of the function is generally the same GND variable. This will simply add the results of the test to the F_tests field of the GND struct ([see below](./Using-FMUT#the-f_tests-struct).
+The first argument to the function is the GND variable containing your data ([see above](./Using-FMUT#the-gnd-and-grp-structures)). The output of the function is generally the same GND variable. This will simply add the results of the test to the F_tests field of the GND struct ([see below](./Using-FMUT#the-f_tests-struct)).
 
 `'bins', 1:6` specifies that bins 1 through 6 contain the six conditions of the 3 x 2 design. In MATLAB `1:6` is short hand for the array `[1, 2, 3, 4, 5, 6]`. If you have non-consecutive bins, or need to re-order your bins, you can specify them via the full array notation.  
   
