@@ -205,7 +205,7 @@ One issue with this solution is that the code that applies formatting to spreads
 2. Open the spreadsheet in Excel and re-save it (this fixes some issues with the way formatting is encoded).
 3. Run `format_xls('filepath/your_spreadsheet.xlsx')` at the MATLAB command line.
 
-This should work on Mac. It will only work on Linux if you have a Python distribution with [openpyxl](https://openpyxl.readthedocs.io/en/default/) that is [properly linked to MATLAB](https://www.mathworks.com/help/matlab/getting-started-with-python.html)).
+This should work on Mac. It will only work on Linux if you have a Python distribution with [openpyxl](https://openpyxl.readthedocs.io/en/default/) that is [properly linked to MATLAB](https://www.mathworks.com/help/matlab/getting-started-with-python.html).
 
 ## Pairwise follow-ups
 
