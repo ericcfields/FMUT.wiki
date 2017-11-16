@@ -200,7 +200,7 @@ If you would like to produce an FMUT-style output spreadsheet for *t*-test resul
  
 Due to limitations with MATLAB’s `xlswrite` function, FMUT is distributed with a third-party function (`xlwrite`) for writing to spreadsheets on non-Windows system. This function seems to work for basic output purposes, but I haven’t tested it nearly as much as the Windows equivalent. 
 
-One issue with this solution is that the code that applies formatting to spreadsheet output has problems working with `xlwrite` created spreadsheets. As a result, spreadsheets are output without formatting applied by default. Here is a slightly annoying work-around if you want to add the formatting:
+One issue with this solution is that the code that applies formatting to spreadsheet output has problems working with `xlwrite` created spreadsheets. As a result, spreadsheets are output without formatting applied by default. Here is a slightly annoying work-around if you want to add the formatting (this should work on Mac; it will only work on Linux if you have a Python distribution with [openpyxl](https://openpyxl.readthedocs.io/en/default/) that is [properly linked to MATLAB](https://www.mathworks.com/help/matlab/getting-started-with-python.html)).
 1. Create the spreadsheet without formatting (this is the default on non-Windows systems).
 2. Open the spreadsheet in Excel and re-save it (this fixes some issues with the way formatting is encoded).
 3. Run `format_xls('filepath/your_spreadsheet.xlsx')` at the MATLAB command line.
