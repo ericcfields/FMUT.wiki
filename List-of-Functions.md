@@ -20,6 +20,7 @@ These are generally not called directly.
 
 Function | Description
 ------------ | ------------
+`add_poi_path` | Add locations of Apache POI library .jar files to MATLAB's static Java class path
 `calc_Fclust` | Sub-function to calculate an effect for cluster mass tests. Called by `FclustGND` and `FclustGRP`.
 `calc_Fmax` | Sub-function to calculate an effect for *F*max tests. Called by `FmaxGND` and `FmaxGRP`.
 `calc_param_ANOVA` | Sub-function calculating a parametric ANOVA at each time point and electrode with various multiple comparison correction options. Called by `FfdrGND` and `FfdrGRP`.
@@ -29,6 +30,7 @@ Function | Description
 `Ftest2xls` | Output *F*-test results to Excel. Called by all *F*-test functions when the ‘output_file’ option is used.
 `get_effects` | Sub-function that figures out all the effects (i.e., interactions and main effects) in a model and their labels based on the factor names.
 `get_int_res` | Calculate interaction residuals for approximate tests of interaction effects.
+`get_poi_paths` | Return full file paths of Apache POI .jar files
 `perm_crANOVA` | Calculate permutation one-way between-subjects ANOVA (*F*-observed and empirical *F*-distribution).
 `perm_rbANOVA` | Calculate permutation within-subjects ANOVA (*F&-observed and empirical *F*-distribution).
 `perm_spANOVA` | Calculate permutation split plot (both within and between subjects factors) ANOVA (*F*-observed and empirical *F*-distribution). 
