@@ -39,12 +39,12 @@ Function | Description
 `report_results` | Report *F*-test results at the MATLAB command window.
 `ttest2xls` | Outputs *t*-test results (e.g., from `tmaxGND` or `clustGND`) to a spreadsheet in the style of FMUT functions.
 
-# Binaries
+# PyInstaller packaged Python code
 
-Binary File | Description
+Folder | Description
 ------------ | ------------
-py_fmut | PyInstaller bundled version of fmut.py that will work without a Python interpreter for Mac.
-py_fmut.exe | PyInstaller bundled version of fmut.py that will work without a Python interpreter for Windows.
+py_fmut_mac | PyInstaller bundled version of fmut.py that will work without a Python interpreter for Mac.
+py_fmut_win | PyInstaller bundled version of fmut.py that will work without a Python interpreter for Windows.
 
 # Third party functions and libraries
 
