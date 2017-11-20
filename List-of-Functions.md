@@ -20,7 +20,7 @@ These are generally not called directly.
 
 Function | Description
 ------------ | ------------
-`add_poi_path` | Add locations of Apache POI library .jar files to MATLAB's static Java class path
+`add_poi_path` | Add locations of Apache POI library .jar files to MATLAB's Java class path
 `calc_Fclust` | Sub-function to calculate an effect for cluster mass tests. Called by `FclustGND` and `FclustGRP`.
 `calc_Fmax` | Sub-function to calculate an effect for *F*max tests. Called by `FmaxGND` and `FmaxGRP`.
 `calc_param_ANOVA` | Sub-function calculating a parametric ANOVA at each time point and electrode with various multiple comparison correction options. Called by `FfdrGND` and `FfdrGRP`.
