@@ -54,7 +54,7 @@ GND = bin_mean(GND, 3, 6, 'High Frequency'); %bin 9
 GND = decimateGND(GND, 4, 'boxcar', [-200 -1], 'yes', 0);
 
 % Visually examine data
-gui_erp(GND))
+gui_erp(GND)
 ```
 
 ## Mass univariate analysis
