@@ -33,7 +33,9 @@ The FMUT implements three main corrections. These are described briefly here, bu
 
 ### Permutation-based *F*max 
 
-This correction uses a permutation approach to estimate the null distribution for *F*max--that is, the expected distribution of the largest *F*-value across the time points and electrodes of interest if the null hypothesis were true. Observed *F*-values exceeding the 1 - α percentile of the distribution are considered significant. 
+This correction uses a permutation approach to estimate the null distribution for *F*max--that is, the expected distribution of the largest *F*-value across the time points and electrodes of interest if the null hypothesis were true. Observed *F*-values exceeding the 1 - α percentile of the distribution are considered significant.
+
+The *F*max correction is conceptually similar to a Bonferroni or Šidák correction. In fact, if the values observed at each time point and electrode were statistically independent, the distribution of *F*max could be calculated from the Šidák inequality. However, the data at nearby electrodes and time points will be positively correlated; the permutation based *F*max approach will therefore provide a less severe correction (and greater power) while maintaining the Type I error rate.
 
 This provides strong family-wise error control: the maximum probability that you will commit a Type I error at even one electrode/time point is α. This means you can have confidence in each significant electrode/time point. The downside is that this test is relatively stringent: it will significantly underestimate the true spatial and temporal extent of an effect.
 
