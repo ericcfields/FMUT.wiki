@@ -1,6 +1,6 @@
 ### Contents
 
-* [Background for EEG/ERP data collection, processing, analysis, and interpretation](./)
+* [Background for EEG/ERP data collection, processing, analysis, and interpretation](./References-and-Further-Reading#background-for-eegerp-data-collection-processing-analysis-and-interpretation)
 * [Introduction and overview of mass univariate statistics and corrections for ERP data](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)
 * [The issue of multiple comparisons and biased statistics in ERP analysis](./References-and-Further-Reading#the-issue-of-multiple-comparisons-and-biased-statistics-in-erp-analysis)
 * [Power, multiple comparisons, researcher degrees of freedom, and replicability](./References-and-Further-Reading#power-multiple-comparisons-researcher-degrees-of-freedom-and-replicability)
