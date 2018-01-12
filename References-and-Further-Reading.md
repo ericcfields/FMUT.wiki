@@ -1,5 +1,6 @@
 ### Contents
 
+* [Background for EEG/ERP data collection, processing, analysis, and interpretation](./)
 * [Introduction and overview of mass univariate statistics and corrections for ERP data](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)
 * [The issue of multiple comparisons and biased statistics in ERP analysis](./References-and-Further-Reading#the-issue-of-multiple-comparisons-and-biased-statistics-in-erp-analysis)
 * [Power, multiple comparisons, researcher degrees of freedom, and replicability](./References-and-Further-Reading#power-multiple-comparisons-researcher-degrees-of-freedom-and-replicability)
@@ -7,6 +8,11 @@
 * [Permutation and resampling statistics](./References-and-Further-Reading#permutation-and-resampling-statistics)
 * [Permutation tests for ANOVA, factorial designs, and multiple regression](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression)
 * [Multiple comparison correction procedures](./References-and-Further-Reading#multiple-comparison-correction-procedures)
+
+## Background for EEG/ERP data collection, processing, analysis, and interpretation
+
+* Cohen, M. X. (2014). Analyzing Neural Time Series Data. Cambridge, MA: MIT Press.
+* Luck, S. J. (2014). An Introduction to the Event-Related Potential Technique (2nd ed.). Cambridge, MA: The MIT Press.
 
 ## Introduction and overview of mass univariate statistics and corrections for ERP data
 
