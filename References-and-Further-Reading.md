@@ -11,8 +11,8 @@
 
 ## Background for EEG/ERP data collection, processing, analysis, and interpretation
 
-* Cohen, M. X. (2014). Analyzing Neural Time Series Data. Cambridge, MA: MIT Press.
-* Luck, S. J. (2014). An Introduction to the Event-Related Potential Technique (2nd ed.). Cambridge, MA: The MIT Press.
+* Cohen, M. X. (2014). *Analyzing Neural Time Series Data*. Cambridge, MA: MIT Press.
+* Luck, S. J. (2014). *An Introduction to the Event-Related Potential Technique* (2nd ed.). Cambridge, MA: The MIT Press.
 
 ## Introduction and overview of mass univariate statistics and corrections for ERP data
 
