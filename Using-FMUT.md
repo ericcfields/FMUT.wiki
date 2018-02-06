@@ -22,7 +22,7 @@
 
 # The GND and GRP structures
 
-The FMUT uses the GND and GRP structs from the Mass Univariate Toolbox. These variables store the data for analysis and also store the results of the tests you run.
+FMUT uses the GND and GRP structs from the Mass Univariate Toolbox. These variables store the data for analysis and also store the results of the tests you run.
 
 Instructions for creating a GND and the meaning of the various fields in the GND are described in the [MUT documentation](http://www.openwetware.org/wiki/Mass_Univariate_ERP_Toolbox:_creating_GND_variables).
 
