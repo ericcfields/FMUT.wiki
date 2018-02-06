@@ -26,5 +26,7 @@ cluster mass | 0 - 300 | 0.054
 cluster mass | 500 - 900 | 0.053
 Fmax | 0 - 300 | 0.052
 Fmax | 500 - 900 | 0.058
- 
-Adapted from: Fields, E. C. (2017). *Event-related potential and functional MRI studies of emotion and self-relevance* (Doctoral Dissertation). Tufts University, Medford, MA.
+  
+  
+This work will be presented at the Cognitive Neuroscience Society meeting in March:  
+Fields, E. C. & Kuperberg, G. R. (2018). [*Having your cake and eating it too: Flexibility and power with mass univariate statistics for ERP data*](https://www.cogneurosociety.org/mycns/?page=poster_detail&id=1849). Poster to be presented at the 25th Annual Meeting of the Cognitive Neuroscience Society, Boston, MA.
