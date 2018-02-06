@@ -50,7 +50,7 @@ The sections below describe how to specify the ANOVA model and the various optio
 
 ### Within-subjects factors
 
-Let’s say you are interested in the effects of priming and corpus frequency on the ERPs elicited by words. Your study uses a 3 (Frequency: low, medium, high) X 2 (Priming: primed, unprimed) design and you want to conduct an ANOVA that will test the two main effects as well as the two-way interaction. In your GND, the bins representing the six relevant conditions are as follows:
+Let’s say you are interested in the effects of semantic priming and corpus frequency on the ERPs elicited by words. Your study uses a 3 (Frequency: low, medium, high) X 2 (Priming: primed, unprimed) design and you want to conduct an ANOVA that will test the two main effects as well as the two-way interaction. In your GND, the bins representing the six relevant conditions are as follows:
 * Bin1: unprimed low frequency
 * Bin2: unprimed medium frequency
 * Bin3: unprimed high frequency
@@ -76,7 +76,7 @@ Whenever you use `FmaxGRP`, `FclustGRP`, or `FfdrGRP`, it is assumed that there 
 
 FMUT only supports designs with a single between-subjects factor. By default, GRP-based functions will include all groups in your GRP variable as the levels of the between-subjects factor. If you would like to use only a subset of the groups, you can use the `'use_groups'` input.
 
-The name of the between-subjects factors defaults to 'Group'. If you would like to use a different name, you can use the `'bg_factor_name'` input.
+The name of the between-subjects factor defaults to 'Group'. If you would like to use a different name, you can use the `'bg_factor_name'` input.
 
 As an example, imagine you are conducting the Frequency x Priming paradigm described above and are interested in how these effects differ across age. You have three groups: teens, young adults, and older adults. You want to conduct a test with *only* the young adults and older adults. Here is the code for a cluster mass test of this design:
 
