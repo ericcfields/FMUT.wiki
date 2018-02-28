@@ -266,10 +266,10 @@ If you are conducting pairwise tests to follow-up a main effect in an ANOVA, you
 
 ### Multiple comparisons correction for pairwise follow-up tests
 
-When multiple pairwise tests are conducted to follow-up an omnibus main effect, a multiple comparisons correction is usually required (although no correction may be required in the case above, where there are only three levels of the factor and the main effect is significant: see Hayter, 1986, *J Am Stat Assoc*). 
+When multiple pairwise tests are conducted to follow-up an omnibus main effect, a multiple comparisons correction is usually required. 
 
-The FMUT does not currently include functionality for applying such multiple comparisons corrections.
+FMUT does not currently include functionality for applying such multiple comparisons corrections.
 
 However, some common corrections can be applied to directly to *p*-values (e.g., Bonferroni or Dunn-Šidák) and thus are easy for researchers to apply themselves to results from FMUT functions. 
 
-For detailed discussion of follow-up tests and multiple comparisons, see [Kirk (2013), Ch. 5](./References-and-Further-Reading#general-background-on-anova-and-related-issues).
+An excellent overview and discussion of follow-up tests and multiple comparison corrections is available in Chapter 5 of [Roger Kirk's *Experimental Design*](./References-and-Further-Reading#general-background-on-anova-and-related-issues).
