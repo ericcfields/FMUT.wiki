@@ -1,4 +1,4 @@
-FMUT is still in beta release and should be used with some caution. The functions that perform the core statistical calculations have been tested quite a bit using several different approaches (e.g., comparison to results form other software and simulation studies). I feel confident using FMUT in my own work.
+FMUT is still in beta release and should be used with some caution. The functions that perform the core statistical calculations have been tested quite a bit using several different approaches (e.g., comparison to results from other software and simulation studies). I feel confident using FMUT in my own work.
 
 **HOWEVER**: Because the software has not been used widely and tested by large numbers of users with different assumptions and different needs, it is possible there are still bugs. 
 
