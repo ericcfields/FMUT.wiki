@@ -28,5 +28,5 @@ Fmax | 0 - 300 | 0.052
 Fmax | 500 - 900 | 0.058
   
   
-This work will be presented at the Cognitive Neuroscience Society meeting in March:  
-Fields, E. C. & Kuperberg, G. R. (2018). [*Having your cake and eating it too: Flexibility and power with mass univariate statistics for ERP data*](https://www.cogneurosociety.org/mycns/?page=poster_detail&id=1849). Poster to be presented at the 25th Annual Meeting of the Cognitive Neuroscience Society, Boston, MA.
+This simulation work was presented at the 2018 Cognitive Neuroscience Society meeting: 
+Fields, E. C. & Kuperberg, G. R. (2018). [*Having your cake and eating it too: Flexibility and power with mass univariate statistics for ERP data*](https://www.cogneurosociety.org/mycns/?page=poster_detail&id=1849). Poster presented at the 25th Annual Meeting of the Cognitive Neuroscience Society, Boston, MA.
