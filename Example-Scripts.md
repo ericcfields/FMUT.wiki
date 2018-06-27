@@ -221,7 +221,7 @@ gui_erp(GND_O)
 
 %% Make GRP
 
-GRP = GNDs2GRP('gui', 'out_fname', 'FreqPrim.GRP');
+GRP = GNDs2GRP('gui', 'out_fname', 'FreqPrime.GRP');
 ```
 
 ## Mass univariate analysis
