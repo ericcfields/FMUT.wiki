@@ -32,7 +32,7 @@ See also [Example Scripts](./Example-Scripts).
 
 # Performing statistical tests
 
-The FMUT implements one-way and factorial within-subjects, between-subjects, and split plot ANOVAs. *F*max, cluster mass, and several false discovery rate (FDR) corrections are supported (see [Mass Univariate Statistics and Corrections](./Mass-Univariate-Statistics-and-Corrections)).
+FMUT implements one-way and factorial within-subjects, between-subjects, and split plot ANOVAs. *F*max, cluster mass, and several false discovery rate (FDR) corrections are supported (see [Mass Univariate Statistics and Corrections](./Mass-Univariate-Statistics-and-Corrections)).
 
 The main functions of FMUT are:
 * `FmaxGND`: *F*max test for fully within-subjects designs
