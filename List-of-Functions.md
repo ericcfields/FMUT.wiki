@@ -32,7 +32,7 @@ Function | Description
 `get_int_res` | Calculate interaction residuals for approximate tests of interaction effects.
 `get_poi_paths` | Return full file paths of Apache POI .jar files
 `perm_crANOVA` | Calculate permutation one-way between-subjects ANOVA (*F*-observed and empirical *F*-distribution).
-`perm_rbANOVA` | Calculate permutation within-subjects ANOVA (*F&-observed and empirical *F*-distribution).
+`perm_rbANOVA` | Calculate permutation within-subjects ANOVA (*F*-observed and empirical *F*-distribution).
 `perm_spANOVA` | Calculate permutation split plot (both within and between subjects factors) ANOVA (*F*-observed and empirical *F*-distribution). 
 `py_addpath` | General purpose function for updating the Python import path from MATLAB.
 `reduce_data` | Reduce data to simplest design that can be used to calculate an equivalent *F*-test.
