@@ -20,7 +20,7 @@ For further discussion, see the [Mass Univariate Toolbox documentation](./http:/
 
 Because individual time points are examined, mass univariate analyses are more affected by high frequency noise than mean amplitude analyses (averaging across time points is itself a kind of low pass filter).
 
-If you plan to use mass univariate analyses, you should attempt to minimize high frequency noise as much as possible (e.g., use jittered presentation of stimuli, eliminate sources of electrical noise, make sure participants are still and relaxed).
+If you plan to use mass univariate analyses, you should attempt to minimize high frequency noise as much as possible (e.g., eliminate sources of electrical noise, make sure participants are still and relaxed).
 
 You should also apply a low pass filter to your data before analysis to remove high frequency noise. Generally a lower cutoff for your low pass filter will increase power, but make sure you understand the effects of the filter you are applying: filters can distort data and have non-intuitive effects. For an excellent introduction to filtering, I recommend Steve Luck's *An Introduction to the Event-Related Potential Technique*. You should especially be careful about low pass filters when temporal resolution is important or when component overlap is a concern (since filters spread information out in time). 
 
