@@ -15,7 +15,7 @@ You will find a lot of useful information that goes beyond what it is available 
 
 ### Copyright, license, and funding
 
-FMUT is developed and maintained by Eric Fields. It is released as free and open source software under the [three clause BSD license](https://github.com/ericcfields/FMUT/blob/master/LICENSE.txt).
+FMUT is developed and maintained by Eric Fields. It is released as free and open source software, meaning you can use the software and the code for free with [little to no restrictions](https://github.com/ericcfields/FMUT/blob/master/LICENSE.txt).
 
 FMUT was originally developed in the NeuroCognition of Language Lab at Tufts University. Development was supported by by NIMH (R01 MH071635) and NICHD (R01 HD082527) to Gina Kuperberg.
 
