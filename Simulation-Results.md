@@ -1,6 +1,6 @@
-**Note:** This simulation work is ongoing and these results should be considered preliminary. Results may be updated or augmented before publication.
+Below is a summary of simulation results reported in:
 
-Here I present some initial simulation results on the Type I error rate and power of the permutation-based mass univariate statistics implemented by the FMUT. 
+Fields, E. C. & Kuperberg, G. R. Fields, E. C., & Kuperberg, G. R. (2018). Having your cake and eating it too: Flexibility and power with mass univariate statistics for ERP data. Preprint available from https://psyarxiv.com/qfkgc
 
 These simulations were carried out by randomly selecting from a large set of real EEG noise trials (i.e., EEG epochs with the average subtracted; see [Groppe, Urbach, & Kutas, 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)). For simulations of power, real ERP effects from studies collected in our lab were added to the ERPs formed from randomly selected noise trials. 
 
@@ -26,7 +26,3 @@ cluster mass | 0 - 300 | 0.054
 cluster mass | 500 - 900 | 0.053
 Fmax | 0 - 300 | 0.052
 Fmax | 500 - 900 | 0.058
-  
-  
-This simulation work was presented at the 2018 Cognitive Neuroscience Society meeting:  
-Fields, E. C. & Kuperberg, G. R. (2018). [*Having your cake and eating it too: Flexibility and power with mass univariate statistics for ERP data*](https://www.cogneurosociety.org/mycns/?page=poster_detail&id=1849). Poster presented at the 25th Annual Meeting of the Cognitive Neuroscience Society, Boston, MA.
