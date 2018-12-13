@@ -1,6 +1,6 @@
 Below is a summary of simulation results reported in:
 
-Fields, E. C. & Kuperberg, G. R. Fields, E. C., & Kuperberg, G. R. (2018). Having your cake and eating it too: Flexibility and power with mass univariate statistics for ERP data. Preprint available from https://psyarxiv.com/qfkgc
+Fields, E. C., & Kuperberg, G. R. (2018). Having your cake and eating it too: Flexibility and power with mass univariate statistics for ERP data. Preprint available from https://psyarxiv.com/qfkgc
 
 These simulations were carried out by randomly selecting from a large set of real EEG noise trials (i.e., EEG epochs with the average subtracted; see [Groppe, Urbach, & Kutas, 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)). For simulations of power, real ERP effects from studies collected in our lab were added to the ERPs formed from randomly selected noise trials. 
 
