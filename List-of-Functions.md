@@ -19,7 +19,7 @@ Function | Description
 Function | Description
 ------------ | ------------
 `add_poi_path` | Add locations of Apache POI library .jar files to MATLAB's Java class path. This should be run as part of FMUT installation on Mac and Linux systems.
-`get_mean_amplitudes` | Get the mean amplitude across the time points/electrodes that were significant in a mass univariate test for each bin and subject; useful for follow-up analyses correlating effect with individual differences, for example.
+`get_mean_amplitude` | Get the mean amplitude across the time points/electrodes that were significant in a mass univariate test for each bin and subject; useful for follow-up analyses correlating effect with individual differences, for example.
 `ttest2xls` | Outputs *t*-test results (e.g., from `tmaxGND` or `clustGND`) to a spreadsheet in the style of FMUT functions.
 
 # Sub-functions
