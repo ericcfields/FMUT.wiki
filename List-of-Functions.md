@@ -3,7 +3,7 @@ For more information and a full list of features for each function, you can call
 >> help FmaxGND
 ```
 
-# Main Functions
+# Main analysis functions
 
 Function | Description
 ------------ | ------------
@@ -14,13 +14,20 @@ Function | Description
 `FmaxGND` | *F*max test for fully within-subjects designs.
 `FmaxGRP` | *F*max mass tests for designs with a between-subjects factor.
 
-# Sub-functions
-
-These are generally not called directly.
+# Other useful functions
 
 Function | Description
 ------------ | ------------
-`add_poi_path` | Add locations of Apache POI library .jar files to MATLAB's Java class path
+`add_poi_path` | Add locations of Apache POI library .jar files to MATLAB's Java class path. This should be run as part of FMUT installation on Mac and Linux systems.
+`get_mean_amplitudes` | Get the mean amplitude across the time points/electrodes that were significant in a mass univariate test for each bin and subject; useful for follow-up analyses correlating effect with individual differences, for example.
+`ttest2xls` | Outputs *t*-test results (e.g., from `tmaxGND` or `clustGND`) to a spreadsheet in the style of FMUT functions.
+
+# Sub-functions
+
+These functions are generally called by one of the main analysis functions, but can sometimes may be useful to call directly.
+
+Function | Description
+------------ | ------------
 `calc_Fclust` | Sub-function to calculate an effect for cluster mass tests. Called by `FclustGND` and `FclustGRP`.
 `calc_Fmax` | Sub-function to calculate an effect for *F*max tests. Called by `FmaxGND` and `FmaxGRP`.
 `calc_param_ANOVA` | Sub-function calculating a parametric ANOVA at each time point and electrode with various multiple comparison correction options. Called by `FfdrGND` and `FfdrGRP`.
@@ -37,7 +44,6 @@ Function | Description
 `py_addpath` | General purpose function for updating the Python import path from MATLAB.
 `reduce_data` | Reduce data to simplest design that can be used to calculate an equivalent *F*-test.
 `report_results` | Report *F*-test results at the MATLAB command window.
-`ttest2xls` | Outputs *t*-test results (e.g., from `tmaxGND` or `clustGND`) to a spreadsheet in the style of FMUT functions.
 
 # PyInstaller packaged Python code
 
