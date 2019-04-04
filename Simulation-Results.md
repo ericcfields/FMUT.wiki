@@ -8,7 +8,7 @@ First, simulations show that when spatial and temporal assumptions are matched, 
 
 Effect | Time Window | Electrodes | cluster mass 0.05 power | cluster mass 0.01 power | Fmax power | BH power | BY power | BKY Power | mean amplitude parametric power | cluster 0.05 temporal extent | cluster 0.01 temporal extent | Fmax temporal extent | BH temporal extent | BY temporal extent | BKY temporal extent
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
-N400 | 300 - 500 | Cz, CP1, CPz, CP2, Pz | 0.82 | 0.79 | 0.79 | 0.68 | 0.41 | 0.67 | 0.76 | 144 | 103 | 73 | 135 | 102 | 150
+N400 | 300 - 500 | Cz, CP1, CPz, CP2, Pz | 0.82 | 0.79 | 0.77 | 0.68 | 0.41 | 0.67 | 0.76 | 144 | 103 | 73 | 135 | 102 | 150
 N400 | 200 - 600 | full 32 | 0.81 | 0.82 | 0.68 | 0.63 | 0.30 | 0.63 | 0.47 | 186 | 173 | 41 | 185 | 97 | 193
 N400 | 0 - 1000 | full 32 | 0.69 | 0.75 | 0.57 | 0.49 | 0.18 | 0.49 | 0.16 | 216 | 188 | 34 | 175 | 81 | 180
 P300 | 500 - 750 | Cz, CP1, CPz, CP2, Pz | 0.39 | 0.37 | 0.34 | 0.24 | 0.10 | 0.25 | 0.34 | 144 | 91 | 45 | 124 | 83 | 139
