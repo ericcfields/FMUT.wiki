@@ -2,7 +2,7 @@ We have conducted simulation studies to examine:
 1) Type I error rates for approximate methods of testing interaction effects in factorial models
 2) The relative power of the various mass univariate methods and the traditional mean amplitude approach.
 
-This work is reported in:
+This work is reported in:  
 Fields, E. C., & Kuperberg, G. R. (in press). Having your cake and eating it too: Flexibility and power with mass univariate statistics for ERP data. *Psychophysiology*. Preprint available from https://psyarxiv.com/qfkgc
 
 Simulations were carried out by randomly selecting from a large set of real EEG noise trials (i.e., EEG epochs with the average subtracted; see [Groppe, Urbach, & Kutas, 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)). For simulations of power, real ERP effects from studies collected in our lab were added to the ERPs formed from randomly selected noise trials.
