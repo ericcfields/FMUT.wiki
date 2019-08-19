@@ -16,7 +16,7 @@
 
 ## Introduction and overview of mass univariate statistics and corrections for ERP data
 
-* Fields, E. C., & Kuperberg, G. R. (2018). Having your cake and eating it too: Flexibility and power with mass univariate statistics for ERP data. Preprint available from https://psyarxiv.com/qfkgc
+* Fields, E. C., & Kuperberg, G. R. (in press). Having your cake and eating it too: Flexibility and power with mass univariate statistics for ERP data. *Psychophysiology*. Preprint available from https://psyarxiv.com/qfkgc
 * Groppe, D. M., Urbach, T. P., & Kutas, M. (2011a). Mass univariate analysis of event-related brain potentials/fields I: A critical tutorial review. *Psychophysiology, 48*(12), 1711-1725.  
 * Groppe, D. M., Urbach, T. P., & Kutas, M. (2011b). Mass univariate analysis of event-related brain potentials/fields II: Simulation studies. *Psychophysiology, 48*(12), 1726-1737.  
 * Luck, S.J. (2014). The mass univariate approach and permutation statistics. https://mitpress.mit.edu/sites/default/files/Ch_13_Mass_Univariate_and_Permutations_0.pdf
