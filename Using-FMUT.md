@@ -130,6 +130,7 @@ This section describes those options and defaults and gives some recommendations
 
 * **q**: The expected false discovery rate proportion. *Default*: `0.05`.
 * **method**: Which of the three main FDR corrections to use. `'bh'` is the classic Benjamini & Hochberg (1995) procedure, which is guaranteed to control FDR when the tests are independent or positively dependent (e.g., positively correlated Gaussians). `'by'` is a much more conservative version that always controls FDR (regardless of the dependency structure of the tests: Benjamini & Yekutieli, 2001). `'bky`' is a "two-stage" version that is more powerful when a lot of the null hypotheses are false (Benjamini, Krieger, & Yekutieli, 2006).  `'bky'` is guaranteed to control FDR when the tests are independent and tends to be slightly less powerful than `'bh'` when few or no null hypothese are false. *Default:* `'bh'`. *Recommendation*: See [Groppe et al. (2011a)](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data).
+* **sphericity_corr**: Correction for violation of sphericity to use when calculating *p*-values before applying the FDR correction. `'none'` calculates the repeated measures ANOVA with no sphericity correction. Correction options are `'gg'` for Greenhouse-Geisser, `'hf'` for Hyunh-Feldt, and `'lb'` for the lower bound correction. *Default*: `'none'`
 
 ### Options for permutation-based tests
 
@@ -165,6 +166,7 @@ The results of every FMUT test you run is stored in the `F_tests` field of your 
 * **estimated_alpha:** For permutation-based tests, the estimated actual alpha. For approximate tests, no estimated alpha is given
 * **seed_state:** The state of the random number generator at the beginning of the test. This allows for exact reproduction of permutation-based tests
 * **exact_test:** For permutation-based tests, a 1 indicates an exact test and a 0 indicates an approximate test for each effect. (See [Permutation Tests for Factorial ANOVA](./Mass-univariate-statistics-and-corrections#permutation-tests-for-factorial-anova).)
+* **sphericity_corr:** For FDR-based tests, the sphericity correction used with the ANOVA
 * **null_test:** An electrode x time point array with 1 for locations where the null was rejected and 0 for locations where it was not for each effect
 * **adj_pval:** An electrode x time point array of multiple comparison corrected *p*-values for each effect
 * **F_obs:** An electrode x time point array of *F*-observed
