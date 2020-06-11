@@ -62,5 +62,5 @@ All third party code and libraries are released under permissive free and open s
 Name | Description
 ------------ | ------------
 Apache POI library | Java API for Microsoft Office documents. Called by xlrwite. See [here](https://poi.apache.org/).
-`epsGG` | Function for calculating the Greenhouse-Geisser estimate of epsilon. See [here](https://www.mathworks.com/matlabcentral/fileexchange/12839-epsgg)
+`epsGG` | Function for calculating the Greenhouse-Geisser estimate of epsilon. See [here](https://www.mathworks.com/matlabcentral/fileexchange/12839-epsgg).
 `xlwrite` | Function for writing to spreadsheets on non-Winows systems. See [here](https://www.mathworks.com/matlabcentral/fileexchange/38591-xlwrite--generate-xls-x--files-without-excel-on-mac-linux-win).
