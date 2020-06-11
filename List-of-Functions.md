@@ -31,6 +31,9 @@ Function | Description
 `calc_Fclust` | Sub-function to calculate an effect for cluster mass tests. Called by `FclustGND` and `FclustGRP`.
 `calc_Fmax` | Sub-function to calculate an effect for *F*max tests. Called by `FmaxGND` and `FmaxGRP`.
 `calc_param_ANOVA` | Sub-function calculating a parametric ANOVA at each time point and electrode with various multiple comparison correction options. Called by `FfdrGND` and `FfdrGRP`.
+`estimate_epsilon` | Calculates the epsilon estimate of the violation of sphericity for each time point and electrode.
+`Fclust_corr` | Apply the cluster correction given *F*-observed and the permutation *F*-distribution.
+`Fmax_corr` | Apply the *F*max correction given *F*-observed and the permutation *F*-distribution.
 `F_sig_raster` | An *F*-test version of the MUT `sig_raster` function.
 `fmut.py` | Python module for FMUT. Provides a function to format spreadsheet output.
 `format_xls` | MATLAB function for applying formatting to FMUT spreadsheet output. Wrapper for fmut.py, py_fmut.exe (Windows), or py_fmut (Mac).
@@ -59,4 +62,5 @@ All third party code and libraries are released under permissive free and open s
 Name | Description
 ------------ | ------------
 Apache POI library | Java API for Microsoft Office documents. Called by xlrwite. See [here](https://poi.apache.org/).
+`epsGG` | Function for calculating the Greenhouse-Geisser estimate of epsilon. See [here](https://www.mathworks.com/matlabcentral/fileexchange/12839-epsgg)
 `xlwrite` | Function for writing to spreadsheets on non-Winows systems. See [here](https://www.mathworks.com/matlabcentral/fileexchange/38591-xlwrite--generate-xls-x--files-without-excel-on-mac-linux-win).
