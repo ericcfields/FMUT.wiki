@@ -2,8 +2,10 @@
 
 **IMPORTANT NOTE:** This is a beta version of this software and likely still contains some bugs (see [Can I trust FMUT results?](./Can-I-trust-FMUT-results%3F)). Please report any bugs, problems, issues, or suggestions to  fieldsec@westminster.edu.
 
-**If you use the toolbox to perform analyses or to produce figures used in a publication, please cite it.** We are currently working on a paper explaining and motivating the tests implemented in FMUT and providing simulation results of their Type I error rate and power. For now, you can cite the software directly:
+**If you use the toolbox to perform analyses or to produce figures used in a publication, please cite it.** You can either cite the software directly
 * Fields, E. C. (2017). Factorial Mass Univariate ERP Toolbox [Computer software]. Available from: https://github.com/ericcfields/FMUT/releases
+or our simulation paper
+* Fields, E. C., & Kuperberg, G. R. (2020). Having your cake and eating it too: Flexibility and power with mass univariate statistics for ERP data. Psychophysiology, 57(2), e13468. https://doi.org/10.1111/psyp.13468
 
 FMUT is a work in progress with regular bug fixes and feature additions. To be notified of updates and future releases, please join the [Mass Univariate Toolbox users group](http://www.openwetware.org/wiki/Mass_Univariate_ERP_Toolbox#Users_Group).
 
