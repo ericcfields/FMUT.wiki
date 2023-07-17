@@ -6,7 +6,7 @@ For example, a while back a colleague of mine got some weird results using FMUT.
 
 This problem was corrected in the 0.3.2 release. But there are probably more errors like this that still exist, and they may produce incorrect results without it being obvious why.
 
-So while I have tested the software quite a bit and feel confident it produces correct results in the large majority of use cases, it is still labelled as being in beta for a reason. **Proceed at your own risk, and always look at your results with a critical eye** (probably a good idea with any software!). If they don't make sense, or something looks wrong, please email me (eric.fields@bc.edu) or the [Mass Univariate Toolbox list](http://www.openwetware.org/wiki/Mass_Univariate_ERP_Toolbox#Users_Group) and we'll try to figure it out.
+So while I have tested the software quite a bit and feel confident it produces correct results in the large majority of use cases, it is still labelled as being in beta for a reason. **Proceed at your own risk, and always look at your results with a critical eye** (probably a good idea with any software!). If they don't make sense, or something looks wrong, please email me (fieldsec@westminster.edu) or the [Mass Univariate Toolbox list](http://www.openwetware.org/wiki/Mass_Univariate_ERP_Toolbox#Users_Group) and we'll try to figure it out.
 
 If you are a MATLAB programmer and would like to see some of the testing FMUT has been through, see:
 https://github.com/ericcfields/FMUT/tree/master/testing
