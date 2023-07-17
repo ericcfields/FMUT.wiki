@@ -23,7 +23,7 @@ A combination of increased Type I error rate and low power can easily lead to a 
 
 The mass univariate approach to analyzing ERPs involves conducting a statistical test (e.g., a *t*-test or ANOVA) at each time point and electrode of interest, and then applying some sort of correction to control the Type I error and/or false discovery rate.
 
-This approach has the advantage of making explicit the often otherwise implicit multiple comparison problem in ERP research. The mass univariate approach also has the advantage of offering a more natural and sensitive way to test the temporal and spatial extent of effects than traditional factorial ANOVA approaches. (It is especially preferable to using electrode or region as a factor in an ANOVA, as this violates the assumption of the ANOVA that all observations are independent.)
+This approach has the advantage of making explicit the often otherwise implicit multiple comparison problem in ERP research. The mass univariate approach also has the advantage of offering a more natural and sensitive way to test the temporal and spatial extent of effects than traditional factorial ANOVA approaches.
 
 The key to the mass univariate approach is to use a multiple comparisons correction that allows sufficient power to detect real effects (as opposed to, for example, Bonferroni or Šidák corrections, which have very low power with a large number of comparisons). The primary methods used to achieve this are permutation-based tests and false discovery rate corrections.
 
