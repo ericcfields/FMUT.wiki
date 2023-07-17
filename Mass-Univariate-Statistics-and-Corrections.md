@@ -29,7 +29,7 @@ The key to the mass univariate approach is to use a multiple comparisons correct
 
 # Corrections
 
-The FMUT implements three main corrections. These are described briefly here, but more detailed description and discussion can be found in [Luck (2014)](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data) and [Groppe et al. (2011a)](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data).
+FMUT implements three main corrections. These are described briefly here, but more detailed description and discussion can be found in [Luck (2014)](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data) and [Groppe et al. (2011a)](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data).
 
 ### Permutation-based *F*max 
 
@@ -37,21 +37,21 @@ This correction uses a permutation approach to estimate the null distribution fo
 
 The *F*max correction is conceptually similar to a Bonferroni or Šidák correction. In fact, if the values observed at each time point and electrode were statistically independent, the distribution of *F*max could be calculated from the Šidák inequality. However, the data at nearby electrodes and time points will be positively correlated; the permutation based *F*max approach will therefore provide a less severe correction (and greater power) while maintaining the Type I error rate.
 
-This provides strong family-wise error control: the maximum probability that you will commit a Type I error at even one electrode/time point is α. This means you can have confidence in each significant electrode/time point. The downside is that this test is relatively stringent: it will significantly underestimate the true spatial and temporal extent of an effect.
+This provides strong family-wise error control: The maximum probability that you will commit a Type I error at even one electrode/time point is α. This means you can have confidence in each significant electrode/time point. The downside is that this test is relatively stringent: It will significantly underestimate the true spatial and temporal extent of an effect.
 
 In terms of detecting whether an effect exists at all (as opposed to accurately assessing its extent), the *F*max approach will generally have less power than the cluster mass approach for (spatially and temporally) widely distributed effects, but will have greater power for focal effects (see [Simulation Results](./Simulation-Results) and [Groppe et al., 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)).
 
-In the FMUT, this correction is implemented via the `FmaxGND` and `FmaxGRP` functions.
+In FMUT, this correction is implemented via the `FmaxGND` and `FmaxGRP` functions.
 
 ### Permutation-based cluster mass
 
 This correction is based on testing clusters for significance, rather than individual electrodes/time points. First, some threshold for cluster inclusion is defined; often this is the *F*-value that would be significant with no correction. Spatially and temporally adjacent points that exceed this threshold are considered a cluster. A cluster mass statistic is calculated by summing all the *F*-values in a cluster. The null distribution for the cluster mass statistic is estimated via a permutation approach, and observed clusters exceeding the 1 - α percentile of the distribution are considered significant.
 
-This provides weak family-wise error control: if no significant effects are present, the probability of a a significant cluster is α. However, significance applies only to a cluster as a whole: you cannot reject the null at individual electrodes/time points within a cluster with a specified probability of error or level of confidence.
+This provides weak family-wise error control: If no significant effects are present, the probability of a a significant cluster is α. However, significance applies only to a cluster as a whole: You cannot reject the null at individual electrodes/time points within a cluster with a specified probability of error or level of confidence.
 
 The cluster mass approach has the best power of the three corrections described here for effects that are relatively broadly distributed across the scalp and time; however, it can have poor power for focal effects (see [Simulation Results](./Simulation-Results) and [Groppe et al., 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)).
 
-In the FMUT, this correction is implemented via the `FclustGND` and `FclustGRP` functions.
+In FMUT, this correction is implemented via the `FclustGND` and `FclustGRP` functions.
 
 
 ### False discovery rate (FDR)
@@ -62,13 +62,13 @@ Like the cluster mass approach, this is weak control of the family-wise error ra
 
 Simulation work suggests the FDR approach has less power than the cluster mass approach for broadly distributed effects and less power than the *F*max approach for focal effects (see [Simulation Results](./Simulation-Results) and [Groppe et al., 2011b](./References-and-Further-Reading#introduction-and-overview-of-mass-univariate-statistics-and-corrections-for-erp-data)).
 
-In the FMUT, this correction is implemented via the `FfdrGND` and `FfdrGRP` functions.
+In FMUT, this correction is implemented via the `FfdrGND` and `FfdrGRP` functions.
 
 # Permutation tests for factorial ANOVA
 
-Permutation tests for multiple regression and factorial ANOVA aren’t as straightforward as for simpler designs. Permutation tests for simple designs are exact tests: they maintain the Type I error rate at exactly α. For some factorial designs an exact test is not possible. In these cases, there are several methods for implementing an approximate test that has a Type I error rate asymptotic to α.
+Permutation tests for multiple regression and factorial ANOVA aren’t as straightforward as for simpler designs. Permutation tests for simple designs are exact tests: They maintain the Type I error rate at exactly α. For some factorial designs an exact test is not possible. In these cases, there are several methods for implementing an approximate test that has a Type I error rate asymptotic to α.
 
-For designs where an exact test is not possible, the FMUT uses the permutation of residuals method to conduct an approximate test. Simulation studies show that this method generally maintains the Type I error rate at an acceptable level (see [Simulation Results](./https://github.com/ericcfields/FMUT/wiki/Simulation-Results) and Anderson & Ter Braak, 2003; Still & White, 1981; Winkler, Ridgway, Webster, Smith, & Nichols, 2014).
+For designs where an exact test is not possible, FMUT uses the permutation of residuals method to conduct an approximate test. Simulation studies show that this method generally maintains the Type I error rate at an acceptable level (see [Simulation Results](./https://github.com/ericcfields/FMUT/wiki/Simulation-Results) and Anderson & Ter Braak, 2003; Still & White, 1981; Winkler, Ridgway, Webster, Smith, & Nichols, 2014).
 
 You can see which effects were calculated as exact tests in the `F_tests.exact_test` field of your `GND` or `GRP`.
 
@@ -76,13 +76,13 @@ For background on permutation tests for factorial ANOVA, see [Permutation tests 
 
 ### How FMUT calculates effects in factorial designs
 
-FMUT reduces the data to the simplest design that can calculate an equivalent test ([Welch, 1990](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression)). For example, take the test of the AxB interaction in a within-subjects design where A has 3 levels and B has 2 levels. You can subtract across the levels of B within each level of A and each subject. You can then conduct a one-way ANOVA comparing these differences across the levels of A. For the unpermuted data this is equivalent to the two-way interaction: it will give the same *F*-value and the same parametric *p*-value. In the case of a permutation test, reducing to a one-way design means you can conduct an exact test rather than needing an approximate method.
+FMUT reduces the data to the simplest design that can calculate an equivalent test ([Welch, 1990](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression)). For example, take the test of the AxB interaction in a within-subjects design where A has 3 levels and B has 2 levels. You can subtract across the levels of B within each level of A and each subject. You can then conduct a one-way ANOVA comparing these differences across the levels of A. For the unpermuted data, this is equivalent to the two-way interaction: It will give the same *F*-value and the same parametric *p*-value. In the case of a permutation test, reducing to a one-way design means you can conduct an exact test rather than needing an approximate method.
 
 FMUT reduces data via the following steps:
-1. Average (within subjects and levels of the other factors) across all within-subjects factors not involved in an effect.
+1. Average (within subjects and levels of the other factors) across all within-subjects factors not involved in the effect currently being tested (note that each test in a factorial design is tested separately).
 2. For interaction effects, iteratively subtract (within subjects and levels of the other factors) across any factors with 2 levels.
 
 The permutation test is then calculated as follows:
-* For effects where this approach allows for reduction to a one-way design, a one-way permutation ANOVA is conducted which gives an exact test. 
+* For effects where this approach allows for reduction to a one-way design, a one-way permutation ANOVA is conducted. This gives an exact test. 
 * For effects in the presence of a between-subjects effect that is not involved in the effect being tested (e.g., fully within-subject main effects and interactions in the context of a design that also contains a between subjects factor), the method of restricted permutation is used ([Anderson & ter Braak, 2003](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression)). That is, permutations occur only within subjects so that the between-subjects effect is held constant. Note, however, that this does not hold interactions with the between-subjects factor constant, and thus does not guarantee an exact test of lower-order effects if such an interaction is present.
-* For interaction effects that cannot be reduced to a one-way design, the method of permutation of residuals is used ([Anderson & ter Braak, 2003](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression)). That is, lower-order effects are subtracted from the data to form residuals, and these residuals are permuted with the interaction effect calculated each time. Because the subtracted effects are only estimates of the true population effects, this provides an approximate test. Simulation studies show that this approach controls the Type I error rate at acceptable levels (Anderson & Ter Braak, 2003; Fields & Kuperberg, 2020; Still & White, 1981; Winkler, Ridgway, Webster, Smith, & Nichols, 2014).
+* For interaction effects that cannot be reduced to a one-way design, the method of permutation of residuals is used ([Anderson & ter Braak, 2003](./References-and-Further-Reading#permutation-tests-for-anova-factorial-designs-and-multiple-regression)). That is, lower-order effects are subtracted from the data to form residuals, and these residuals are permuted. Because the subtracted effects are only estimates of the true population effects, this provides an approximate test. Simulation studies show that this approach controls the Type I error rate at acceptable levels (Anderson & Ter Braak, 2003; Fields & Kuperberg, 2020; Still & White, 1981; Winkler, Ridgway, Webster, Smith, & Nichols, 2014).
