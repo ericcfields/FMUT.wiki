@@ -22,6 +22,6 @@ Because individual time points are examined, mass univariate analyses are more a
 
 If you plan to use mass univariate analyses, you should attempt to minimize high frequency noise as much as possible (e.g., eliminate sources of electrical noise, make sure participants are still and relaxed).
 
-You should also apply a low pass filter to your data before analysis to remove high frequency noise. The effects of low pass filters on power has not been systematically tested. Lower filter cut-offs are likely to generally increase power, at least for long latency components. On the other hand, a lower filter cut-offs reduce temporal precision, increase component overlap, and may reduce effect sizes for short-lived components (e.g., the early sensory response). 
+You should also apply a low pass filter to your data before analysis to remove high frequency noise. The effects of low pass filters on power has not been systematically tested. Lower filter cut-offs are likely to generally increase power, at least for long latency components. On the other hand, lower filter cut-offs reduce temporal precision, increase component overlap, and may reduce effect sizes for short-lived components (e.g., the early sensory response). 
 
 The ideal filter will depend on your data and research questions, so it is important to you understand the effects of the filter you are applying. For an excellent introduction to filtering, I recommend Steve Luck's *An Introduction to the Event-Related Potential Technique*.
