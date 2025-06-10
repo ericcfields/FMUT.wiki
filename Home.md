@@ -1,6 +1,6 @@
 # Factorial Mass Univariate ERP Toolbox Documentation
 
-**IMPORTANT NOTE:** This is a beta version of this software and likely still contains some bugs (see [Can I trust FMUT results?](./Can-I-trust-FMUT-results%3F)). Please report any bugs, problems, issues, or suggestions to  e_fields2@uncg.edu
+**IMPORTANT NOTE:** This is a beta version of this software and likely still contains some bugs (see [Can I trust FMUT results?](./Can-I-trust-FMUT-results%3F)). Please report any bugs, problems, issues, or suggestions to Eric Fields at e_fields2@uncg.edu
 
 **If you use the toolbox to perform analyses or to produce figures used in a publication, please cite it.** You can either cite the software directly
 * Fields, E. C. (2017). Factorial Mass Univariate ERP Toolbox [Computer software]. Available from: https://github.com/ericcfields/FMUT/releases
