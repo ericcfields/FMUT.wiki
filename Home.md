@@ -1,6 +1,6 @@
 # Factorial Mass Univariate ERP Toolbox Documentation
 
-**IMPORTANT NOTE:** This is a beta version of this software and likely still contains some bugs (see [Can I trust FMUT results?](./Can-I-trust-FMUT-results%3F)). Please report any bugs, problems, issues, or suggestions to  fieldsec@westminster.edu.
+**IMPORTANT NOTE:** This is a beta version of this software and likely still contains some bugs (see [Can I trust FMUT results?](./Can-I-trust-FMUT-results%3F)). Please report any bugs, problems, issues, or suggestions to  e_fields2@uncg.edu
 
 **If you use the toolbox to perform analyses or to produce figures used in a publication, please cite it.** You can either cite the software directly
 * Fields, E. C. (2017). Factorial Mass Univariate ERP Toolbox [Computer software]. Available from: https://github.com/ericcfields/FMUT/releases
@@ -18,7 +18,7 @@ You will find a lot of useful information that goes beyond what it is available 
 
 ### Copyright, license, and funding
 
-FMUT is developed and maintained by [Eric Fields](https://www.westminster.edu/profile.cfm?fieldsec). It is released as free and open source software, meaning you can use the software and the code for free with [little to no restrictions](https://github.com/ericcfields/FMUT/blob/master/LICENSE.txt).
+FMUT is developed and maintained by Eric Fields. It is released as free and open source software, meaning you can use the software and the code for free with [little to no restrictions](https://github.com/ericcfields/FMUT/blob/master/LICENSE.txt).
 
 FMUT was originally developed in the NeuroCognition of Language Lab at Tufts University. Development was supported by by NIMH (R01 MH071635) and NICHD (R01 HD082527) to Gina Kuperberg.
 
